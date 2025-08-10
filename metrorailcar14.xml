@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelInfo guid="{cf280f6e-7474-4b84-b28a-65b9be95e6d2}" version="1.1">
+  <ItemSettings>
+    <ContentType>SCENERY</ContentType>
+    <Title>Simple Scenery</Title>
+    <Manufacturer />
+    <Creator>My Company</Creator>
+  </ItemSettings>
+  <Flags>
+    <VisibleInStore>false</VisibleInStore>
+    <CanBeReferenced>false</CanBeReferenced>
+  </Flags>
+  <AssetGroups>
+    <AssetGroup Name="ContentInfo">
+      <Type Version="0">Copy</Type>
+      <Flags>
+        <FSXCompatibility>false</FSXCompatibility>
+      </Flags>
+      <AssetDir>PackageDefinitions\mycompany-scenery-simple\ContentInfo\</AssetDir>
+      <OutputDir>ContentInfo\mycompany-scenery-simple\</OutputDir>
+    </AssetGroup>
+    <AssetGroup Name="mymodellib">
+      <Type Version="1">ModelLib</Type>
+      <Flags>
+        <FSXCompatibility>false</FSXCompatibility>
+      </Flags>
+      <AssetDir>PackageSources\modelLib\</AssetDir>
+      <OutputDir>scenery\mycompany\</OutputDir>
+    </AssetGroup>
+    <AssetGroup Name="myscene">
+      <Type Version="0">BGL</Type>
+      <Flags>
+        <FSXCompatibility>false</FSXCompatibility>
+      </Flags>
+      <AssetDir>PackageSources\scene\</AssetDir>
+      <OutputDir>scenery\mycompany\</OutputDir>
+    </AssetGroup>
+  </AssetGroups>
+</ModelInfo>

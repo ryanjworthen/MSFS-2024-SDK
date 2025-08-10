@@ -1,0 +1,1466 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SimBase.Document Type="MissionFile" version="1,0">
+
+  <!-- Human-readable mission name -->
+  <Title>Miami Metrorail Mission</Title>
+  <!-- Must match this filename exactly -->
+  <Filename>metrorailtrain.xml</Filename>
+
+  <WorldBase.Flight>
+
+    <!-- Your AI container definition; no <Scripts> here! -->
+    <SimContain.Container InstanceId="{3E7B2EAE-6F01-4F3B-8A9E-62F0A155D72D}">
+      <SimBase.Descr>Miami-Metrorail Brain</SimBase.Descr>
+      <WorldBase.Activated>true</WorldBase.Activated>
+      <ContainerID>1234567890</ContainerID>
+      <IdentificationNumber>0</IdentificationNumber>
+      <WorldBase.IsOnGround>true</WorldBase.IsOnGround>
+      <WorldBase.ContainerTitle>Miami_Metrorail</WorldBase.ContainerTitle>
+      <AIType>GroundVehicle</AIType>
+
+      <ParameterAI>
+        <GroundCruiseSpeed>20</GroundCruiseSpeed>
+        <GroundTurnSpeed>10</GroundTurnSpeed>
+        <GroundTurnTime>30</GroundTurnTime>
+        <YieldToUser>false</YieldToUser>
+        <KeepLastHeading>true</KeepLastHeading>
+        <CanReverse>false</CanReverse>
+
+        <!-- ■■■ WAYPOINTS BEGIN HERE ■■■ -->
+        <WaypointList>
+          <WrapWaypoints>true</WrapWaypoints>
+          <CurrentWaypoint>0</CurrentWaypoint>
+          <BackupToFirst>false</BackupToFirst>
+          <AlwaysBackUp>false</AlwaysBackUp>
+
+        <Waypoint InstanceId="{BE19D812-5AAC-4EB3-AB01-70F3A73291FC}">
+          <Descr>Waypoint1</Descr>
+          <WaypointID>0</WaypointID>
+          <WorldPosition>25.79628249816988,-80.25868253746421,0</WorldPosition>
+        </Waypoint>
+
+        <Waypoint InstanceId="{53322FAC-D98E-4725-BCEA-741F16460D4A}">
+          <Descr>Waypoint2</Descr>
+          <WaypointID>1</WaypointID>
+          <WorldPosition>25.7962934481158,-80.25853417169898,0</WorldPosition>
+        </Waypoint>
+
+        <Waypoint InstanceId="{95D28C03-20CB-4B80-B810-82B0AB22B4E0}">
+          <Descr>Waypoint3</Descr>
+          <WaypointID>2</WaypointID>
+          <WorldPosition>25.7986274890753,-80.25861349094991,0</WorldPosition>
+        </Waypoint>
+
+</Waypoint>
+<Waypoint InstanceId = "{a0a36f3d-b45c-4380-b1a3-a8de1c39f64a}">
+<Descr>Waypoint4</Descr>
+<WaypointID>3</WaypointID>
+<WorldPosition>25.79934794975333,-80.25863853216781,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{9dc4e6b6-4a76-4123-86f4-bdce2401e0be}">
+<Descr>Waypoint5</Descr>
+<WaypointID>4</WaypointID>
+<WorldPosition>25.79989849188085,-80.25865953479007,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{be543032-beb3-4e3c-bef6-7134e83fae5c}">
+<Descr>Waypoint6</Descr>
+<WaypointID>5</WaypointID>
+<WorldPosition>25.80042728593256,-80.25867934074185,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{801e93d2-8ca9-4ab8-83d4-d89b60e86ac4}">
+<Descr>Waypoint7</Descr>
+<WaypointID>6</WaypointID>
+<WorldPosition>25.80218818518161,-80.25873220797821,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{3a264f95-abd8-4c6f-97c7-74ae6559d926}">
+<Descr>Waypoint8</Descr>
+<WaypointID>7</WaypointID>
+<WorldPosition>25.80263173582973,-80.25872657350406,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{ce5d6e3d-02c6-483e-a3c2-6b3935477467}">
+<Descr>Waypoint9</Descr>
+<WaypointID>8</WaypointID>
+<WorldPosition>25.80312713758741,-80.25867531348555,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{8197c372-81b6-4a00-9496-7d2bc8eefe2e}">
+<Descr>Waypoint10</Descr>
+<WaypointID>9</WaypointID>
+<WorldPosition>25.80408834950176,-80.25853937704332,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{59ee227b-c180-4cfa-924d-f26922a827bb}">
+<Descr>Waypoint11</Descr>
+<WaypointID>10</WaypointID>
+<WorldPosition>25.80507489306602,-80.25839575716907,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{fad7ef29-6818-4391-bbb1-e2d732698b83}">
+<Descr>Waypoint12</Descr>
+<WaypointID>11</WaypointID>
+<WorldPosition>25.80557598545911,-80.258317442474,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{89e5211a-6896-4e62-94bc-15a950d98b46}">
+<Descr>Waypoint13</Descr>
+<WaypointID>12</WaypointID>
+<WorldPosition>25.80645987623269,-80.25819417233375,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{48bf0513-1dd9-4ab7-b9de-968d647cf824}">
+<Descr>Waypoint14</Descr>
+<WaypointID>13</WaypointID>
+<WorldPosition>25.8066513052602,-80.25816525304427,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{38ed13bc-7070-4db4-ad23-b777bc0af130}">
+<Descr>Waypoint15</Descr>
+<WaypointID>14</WaypointID>
+<WorldPosition>25.80700588195522,-80.25811365776795,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{d7e254d4-a4c9-42c7-aa14-ea45ac5a7fa3}">
+<Descr>Waypoint16</Descr>
+<WaypointID>15</WaypointID>
+<WorldPosition>25.80732254827434,-80.25805145873926,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{34a798b0-de55-4347-b969-fc0b8112889a}">
+<Descr>Waypoint17</Descr>
+<WaypointID>16</WaypointID>
+<WorldPosition>25.80764190926844,-80.25796276881002,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{4958ac5e-f3b0-4a7a-b4f1-ff2c9cbb61ac}">
+<Descr>Waypoint18</Descr>
+<WaypointID>17</WaypointID>
+<WorldPosition>25.80797562124226,-80.25782967576083,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{1ce2b632-3473-4215-acc9-03160e8c0eb9}">
+<Descr>Waypoint19</Descr>
+<WaypointID>18</WaypointID>
+<WorldPosition>25.80825489069723,-80.25768377284439,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{0e4fad2b-65a1-4a50-9c2f-082a3485c071}">
+<Descr>Waypoint20</Descr>
+<WaypointID>19</WaypointID>
+<WorldPosition>25.80849686157316,-80.25752844574006,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{8e5d412e-ed6c-4f3f-a105-fa90df72fbbf}">
+<Descr>Waypoint21</Descr>
+<WaypointID>20</WaypointID>
+<WorldPosition>25.8087372095002,-80.25735241214923,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{573d1953-a2f5-47a6-9704-32635dfb9c3b}">
+<Descr>Waypoint22</Descr>
+<WaypointID>21</WaypointID>
+<WorldPosition>25.80899113938175,-80.25712632885417,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{4c3d2f29-7d80-4f64-9335-818d7fabacbb}">
+<Descr>Waypoint23</Descr>
+<WaypointID>22</WaypointID>
+<WorldPosition>25.80931741046439,-80.25677118267919,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{bddad1ed-ff8c-440a-9508-ce517f0d51d7}">
+<Descr>Waypoint24</Descr>
+<WaypointID>23</WaypointID>
+<WorldPosition>25.80948828796451,-80.25654408721768,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{6cc340fa-e65e-4a32-800e-b7c976aa20e9}">
+<Descr>Waypoint25</Descr>
+<WaypointID>24</WaypointID>
+<WorldPosition>25.80960689777227,-80.25635598345271,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{9c0830ef-80dc-4d16-b714-632bbada7c85}">
+<Descr>Waypoint26</Descr>
+<WaypointID>25</WaypointID>
+<WorldPosition>25.80979848154213,-80.25601360258412,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{500fffed-3379-4643-b961-0ffc2cc20aa8}">
+<Descr>Waypoint27</Descr>
+<WaypointID>26</WaypointID>
+<WorldPosition>25.80990015513591,-80.25579257290924,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{c2d8421a-4a89-45a2-8668-38eff1673ba2}">
+<Descr>Waypoint28</Descr>
+<WaypointID>27</WaypointID>
+<WorldPosition>25.80999869177369,-80.25552465357309,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{f649b55e-b414-487f-bf96-722565d5741c}">
+<Descr>Waypoint29</Descr>
+<WaypointID>28</WaypointID>
+<WorldPosition>25.810119646309,-80.25512531510672,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{f5fd1e68-a6a7-4e84-bf03-b0665deae8b3}">
+<Descr>Waypoint30</Descr>
+<WaypointID>29</WaypointID>
+<WorldPosition>25.81019534845769,-80.25477258823345,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{c86515d6-660a-4b2c-b37f-2ec22e8d4fcb}">
+<Descr>Waypoint31</Descr>
+<WaypointID>30</WaypointID>
+<WorldPosition>25.81026426611319,-80.25440951811129,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{9c0069cc-6953-41f7-8c1e-cd6c85027abe}">
+<Descr>Waypoint32</Descr>
+<WaypointID>31</WaypointID>
+<WorldPosition>25.8105502608771,-80.25289304589093,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{e00b4f3f-7e85-4948-9adc-7c2e211b3b27}">
+<Descr>Waypoint33</Descr>
+<WaypointID>32</WaypointID>
+<WorldPosition>25.81068063848077,-80.2522128735807,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{f57c884d-8768-485d-a31d-9dd44484b91e}">
+<Descr>Waypoint34</Descr>
+<WaypointID>33</WaypointID>
+<WorldPosition>25.81074824757717,-80.2519562683006,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{7d10c9bd-3da4-47da-b46e-2752acf1d6df}">
+<Descr>Waypoint35</Descr>
+<WaypointID>34</WaypointID>
+<WorldPosition>25.81084092257205,-80.25166824701664,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{2385b17d-c2f1-4bea-af26-b90b1acb1785}">
+<Descr>Waypoint36</Descr>
+<WaypointID>35</WaypointID>
+<WorldPosition>25.81094822608768,-80.25140461987782,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{4ef802ef-0e8e-4ee2-ad2c-28966db6da04}">
+<Descr>Waypoint37</Descr>
+<WaypointID>36</WaypointID>
+<WorldPosition>25.81110081002348,-80.25108130096636,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{b19324fb-6390-4a89-baf3-9ecdc686eb63}">
+<Descr>Waypoint38</Descr>
+<WaypointID>37</WaypointID>
+<WorldPosition>25.81129013349067,-80.2507747098437,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{f9d85d44-f2e4-41ae-9332-908be01cdc71}">
+<Descr>Waypoint39</Descr>
+<WaypointID>38</WaypointID>
+<WorldPosition>25.81159355232797,-80.25033174358296,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{0f766226-a6c2-4976-8ad9-815db8ab5c73}">
+<Descr>Waypoint40</Descr>
+<WaypointID>39</WaypointID>
+<WorldPosition>25.81180241805882,-80.25001536426225,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{50bff53e-fa49-4a87-9885-3a00adb55e69}">
+<Descr>Waypoint41</Descr>
+<WaypointID>40</WaypointID>
+<WorldPosition>25.81195161191205,-80.24975624019149,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{824596cf-5a7b-4136-b61a-3fdad23d2b12}">
+<Descr>Waypoint42</Descr>
+<WaypointID>41</WaypointID>
+<WorldPosition>25.81206414815563,-80.24954645814769,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{2fad689d-52bd-413e-9359-f1466a5044a8}">
+<Descr>Waypoint43</Descr>
+<WaypointID>42</WaypointID>
+<WorldPosition>25.8121710739966,-80.24929189740575,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{7983b44c-ecdd-432f-aeec-cc24428033f4}">
+<Descr>Waypoint44</Descr>
+<WaypointID>43</WaypointID>
+<WorldPosition>25.81227383558257,-80.24900165938999,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{9cd7d1ec-033e-4d8a-9913-b8e2205d15a6}">
+<Descr>Waypoint45</Descr>
+<WaypointID>44</WaypointID>
+<WorldPosition>25.81236713161447,-80.2486691458802,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{b436e931-ae63-4cd4-928b-642ec2e3559b}">
+<Descr>Waypoint46</Descr>
+<WaypointID>45</WaypointID>
+<WorldPosition>25.81243390627767,-80.24829582859246,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{e7d71a2f-b5f7-405e-a975-cf87a83b04ff}">
+<Descr>Waypoint47</Descr>
+<WaypointID>46</WaypointID>
+<WorldPosition>25.81247114165928,-80.24789198698907,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{0e613426-ea39-41ee-952c-bde60ca25dfd}">
+<Descr>Waypoint48</Descr>
+<WaypointID>47</WaypointID>
+<WorldPosition>25.81250059833718,-80.2471843787707,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{830e490b-2165-442c-b95f-1ae7dd92ef49}">
+<Descr>Waypoint49</Descr>
+<WaypointID>48</WaypointID>
+<WorldPosition>25.81250672491117,-80.2468038870483,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{91a5a460-2ff6-4b39-822c-3a27b5dbcec8}">
+<Descr>Waypoint50</Descr>
+<WaypointID>49</WaypointID>
+<WorldPosition>25.81254651975839,-80.24563765489226,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{f367ed9a-7b79-4067-b3e6-7b30f6e4729f}">
+<Descr>Waypoint51</Descr>
+<WaypointID>50</WaypointID>
+<WorldPosition>25.81259817672052,-80.24400257967157,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{c9507bed-41a0-46f5-88fb-43fadac325cb}">
+<Descr>Waypoint52</Descr>
+<WaypointID>51</WaypointID>
+<WorldPosition>25.81264935050356,-80.242346712459,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{c9c90726-7a9b-461a-bc97-380c4595c72e}">
+<Descr>Waypoint53</Descr>
+<WaypointID>52</WaypointID>
+<WorldPosition>25.81267393731745,-80.24153283107877,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{0ebe64b0-6c50-44e6-ab0b-f1ca78c61a13}">
+<Descr>Waypoint54</Descr>
+<WaypointID>53</WaypointID>
+<WorldPosition>25.81268489875802,-80.24102296900722,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{13ffde42-75eb-4165-b59f-796196d67daf}">
+<Descr>Waypoint55</Descr>
+<WaypointID>54</WaypointID>
+<WorldPosition>25.81268171288074,-80.24068841864586,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{c8ce52b6-de7a-4fc2-9cdf-1b93802238ea}">
+<Descr>Waypoint56</Descr>
+<WaypointID>55</WaypointID>
+<WorldPosition>25.81266300968188,-80.24036830729908,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{8e1ad2ca-b661-4803-8c39-9b91bfa11924}">
+<Descr>Waypoint57</Descr>
+<WaypointID>56</WaypointID>
+<WorldPosition>25.81263441563218,-80.23993625971168,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{e9eb401e-3923-4afa-a641-4b1d9ed140b5}">
+<Descr>Waypoint58</Descr>
+<WaypointID>57</WaypointID>
+<WorldPosition>25.81250858243185,-80.23887713470926,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{a48aff37-e3eb-477d-8eb7-2eebdb10e100}">
+<Descr>Waypoint59</Descr>
+<WaypointID>58</WaypointID>
+<WorldPosition>25.81244712120323,-80.23831577521221,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{b2af8dff-c70a-4a1a-9e8c-a7c87d1ff6c8}">
+<Descr>Waypoint60</Descr>
+<WaypointID>59</WaypointID>
+<WorldPosition>25.81237526591436,-80.23771806074812,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{7805f937-d6a3-44f0-9658-e6d5a2d02adc}">
+<Descr>Waypoint61</Descr>
+<WaypointID>60</WaypointID>
+<WorldPosition>25.81233815638182,-80.23735956647771,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{2766c7b2-6e4a-4e55-aa8b-6fed0c9a11d6}">
+<Descr>Waypoint62</Descr>
+<WaypointID>61</WaypointID>
+<WorldPosition>25.81233921777787,-80.23706175203812,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{03a4ebdc-d768-4def-9484-39784b54b8ea}">
+<Descr>Waypoint63</Descr>
+<WaypointID>62</WaypointID>
+<WorldPosition>25.81234031102546,-80.2366401418915,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{b6656d85-1e5a-4f3a-b1fd-5a2f8e81ad00}">
+<Descr>Waypoint64</Descr>
+<WaypointID>63</WaypointID>
+<WorldPosition>25.81234572328324,-80.23637831535815,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{59254975-6c83-43c3-b895-3a3a155cb196}">
+<Descr>Waypoint65</Descr>
+<WaypointID>64</WaypointID>
+<WorldPosition>25.81235082028762,-80.23529174465159,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{01d7179d-716d-418a-9f63-939d55dddc6f}">
+<Descr>Waypoint66</Descr>
+<WaypointID>65</WaypointID>
+<WorldPosition>25.81234935045217,-80.23402350790978,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{82dc698b-9b47-4465-8e51-92536b8fd73f}">
+<Descr>Waypoint67</Descr>
+<WaypointID>66</WaypointID>
+<WorldPosition>25.81235031652517,-80.23269696248059,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{12b576f4-e5db-4b72-990c-b01edf82a022}">
+<Descr>Waypoint68</Descr>
+<WaypointID>67</WaypointID>
+<WorldPosition>25.81236458699817,-80.23225763430659,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{bbef7095-ec89-44c4-897a-edf216ba3e80}">
+<Descr>Waypoint69</Descr>
+<WaypointID>68</WaypointID>
+<WorldPosition>25.8123735463126,-80.2317892453007,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{1ad05a7d-c95d-407d-b47b-77d0b5de7ab3}">
+<Descr>Waypoint70</Descr>
+<WaypointID>69</WaypointID>
+<WorldPosition>25.81238114827413,-80.23133984731486,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{4ad20803-17e8-43f9-be99-71efcfa4e2f9}">
+<Descr>Waypoint71</Descr>
+<WaypointID>70</WaypointID>
+<WorldPosition>25.81239834736368,-80.23070451100182,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{95345799-5f92-4854-970e-db0985190f4f}">
+<Descr>Waypoint72</Descr>
+<WaypointID>71</WaypointID>
+<WorldPosition>25.81243239056692,-80.22911455110759,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{aae0c13a-f6b9-42c7-b0ed-de545b68ce21}">
+<Descr>Waypoint73</Descr>
+<WaypointID>72</WaypointID>
+<WorldPosition>25.81244243900548,-80.22870385268222,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{1ee42730-35ea-465c-9ae2-82670a5a4cf0}">
+<Descr>Waypoint74</Descr>
+<WaypointID>73</WaypointID>
+<WorldPosition>25.81244741739626,-80.2283380634187,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{f4f3bb97-f55d-42fd-9e16-457e44b92b9c}">
+<Descr>Waypoint75</Descr>
+<WaypointID>74</WaypointID>
+<WorldPosition>25.81247934094009,-80.22689896314773,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{875ce29e-f958-421f-9d94-0f9e40ee2e89}">
+<Descr>Waypoint76</Descr>
+<WaypointID>75</WaypointID>
+<WorldPosition>25.81270097785442,-80.21937536244938,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{96054e78-14fe-45db-a0e7-2ea5c7bdc0c1}">
+<Descr>Waypoint77</Descr>
+<WaypointID>76</WaypointID>
+<WorldPosition>25.8127168666004,-80.21885239136266,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{bdd99898-c19c-4e72-b919-a5c7a57a2498}">
+<Descr>Waypoint78</Descr>
+<WaypointID>77</WaypointID>
+<WorldPosition>25.81271429734342,-80.21851341600366,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{8aea4f0b-663c-4caa-9a42-07ecb9aa5dcd}">
+<Descr>Waypoint79</Descr>
+<WaypointID>78</WaypointID>
+<WorldPosition>25.81269511736655,-80.21825778742976,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{04b0fe37-6722-4b71-8f17-30cb9652d1f3}">
+<Descr>Waypoint80</Descr>
+<WaypointID>79</WaypointID>
+<WorldPosition>25.81264316455544,-80.21793875179348,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{d7283aed-0d5f-48e8-b77c-627330256b0b}">
+<Descr>Waypoint81</Descr>
+<WaypointID>80</WaypointID>
+<WorldPosition>25.81257106402678,-80.21765918000516,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{4bec8104-570e-4195-9e48-f4a8487e5a82}">
+<Descr>Waypoint82</Descr>
+<WaypointID>81</WaypointID>
+<WorldPosition>25.81239981615685,-80.21722632931281,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{bd33527d-a818-4043-9bfc-a8443c6ae357}">
+<Descr>Waypoint83</Descr>
+<WaypointID>82</WaypointID>
+<WorldPosition>25.81226562398786,-80.2169654332898,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{26f7ba98-5d87-421c-8580-1114ef3cf236}">
+<Descr>Waypoint84</Descr>
+<WaypointID>83</WaypointID>
+<WorldPosition>25.81209689793139,-80.21670297312501,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{f0f05d18-2448-462a-a3c0-04777bab6f1f}">
+<Descr>Waypoint85</Descr>
+<WaypointID>84</WaypointID>
+<WorldPosition>25.81187971183763,-80.21644636506414,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{859ea918-2097-4e57-9df3-65c41511edd8}">
+<Descr>Waypoint86</Descr>
+<WaypointID>85</WaypointID>
+<WorldPosition>25.81166917829382,-80.21624768342176,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{7705bf20-e6f6-49ce-b287-c741dc96660e}">
+<Descr>Waypoint87</Descr>
+<WaypointID>86</WaypointID>
+<WorldPosition>25.81142098872391,-80.21604527666021,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{5e7106f7-4559-4fa1-9ab3-fa1cfbf1b173}">
+<Descr>Waypoint88</Descr>
+<WaypointID>87</WaypointID>
+<WorldPosition>25.8110633192213,-80.21584730557069,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{36a8c888-2195-45c8-8092-05f32c76249f}">
+<Descr>Waypoint89</Descr>
+<WaypointID>88</WaypointID>
+<WorldPosition>25.81077931331895,-80.21572626999485,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{531fec0f-8206-4a77-a9e1-ca01660c3dfb}">
+<Descr>Waypoint90</Descr>
+<WaypointID>89</WaypointID>
+<WorldPosition>25.81051815594333,-80.21564813490858,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{034fa22a-fe9d-4120-90db-3cb28382796d}">
+<Descr>Waypoint91</Descr>
+<WaypointID>90</WaypointID>
+<WorldPosition>25.81017698163768,-80.21559228249833,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{8a5877d5-dce5-49ee-810f-a189db10556e}">
+<Descr>Waypoint92</Descr>
+<WaypointID>91</WaypointID>
+<WorldPosition>25.80984135113794,-80.21557053758278,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{00bb8d50-e0e8-458b-bb9f-d31f30e3a57c}">
+<Descr>Waypoint93</Descr>
+<WaypointID>92</WaypointID>
+<WorldPosition>25.80946462369291,-80.2155593509932,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{921ebd53-c18b-458f-adfc-08b82ccd964d}">
+<Descr>Waypoint94</Descr>
+<WaypointID>93</WaypointID>
+<WorldPosition>25.80783085045941,-80.21549513108383,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{09749c21-c753-42af-afd0-71c63b86f399}">
+<Descr>Waypoint95</Descr>
+<WaypointID>94</WaypointID>
+<WorldPosition>25.80730469455847,-80.21547063766975,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{5caf0572-4ef1-4262-8f00-dbb057ecfc54}">
+<Descr>Waypoint96</Descr>
+<WaypointID>95</WaypointID>
+<WorldPosition>25.80637857666035,-80.21543215457322,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{75a7da07-57a0-450d-a57d-6fe7cfbd3302}">
+<Descr>Waypoint97</Descr>
+<WaypointID>96</WaypointID>
+<WorldPosition>25.80596809679693,-80.21541377892953,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{db148eee-5408-4eea-9e21-2ec5ac1e6dca}">
+<Descr>Waypoint98</Descr>
+<WaypointID>97</WaypointID>
+<WorldPosition>25.80536865547843,-80.21539491303702,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{6719c31c-9629-4745-95f8-44adc95d36a3}">
+<Descr>Waypoint99</Descr>
+<WaypointID>98</WaypointID>
+<WorldPosition>25.80490756539469,-80.21537702159208,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{fb30044f-3e13-4459-8d25-091904eb57a9}">
+<Descr>Waypoint100</Descr>
+<WaypointID>99</WaypointID>
+<WorldPosition>25.80234039470221,-80.21527784879646,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{1b2c9170-321e-475c-83d7-86be083f1692}">
+<Descr>Waypoint101</Descr>
+<WaypointID>100</WaypointID>
+<WorldPosition>25.80198156812001,-80.21527472749291,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{2026c1b1-e4f9-4ba9-adfc-4a42346d4801}">
+<Descr>Waypoint102</Descr>
+<WaypointID>101</WaypointID>
+<WorldPosition>25.80153518377699,-80.21528671339674,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{91b43a32-2c24-4203-99d1-139b3c3c0dfa}">
+<Descr>Waypoint103</Descr>
+<WaypointID>102</WaypointID>
+<WorldPosition>25.80131393703149,-80.21529794797712,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{eb8ee699-d855-4aa3-8c84-375e5ec98ba6}">
+<Descr>Waypoint104</Descr>
+<WaypointID>103</WaypointID>
+<WorldPosition>25.80042660860331,-80.21535429554891,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{6dfe2e58-df54-48bc-ad10-92af585b2e57}">
+<Descr>Waypoint105</Descr>
+<WaypointID>104</WaypointID>
+<WorldPosition>25.80001122779038,-80.21537866498359,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{e2d8a344-ec76-4da8-8617-9539b2f71fb1}">
+<Descr>Waypoint106</Descr>
+<WaypointID>105</WaypointID>
+<WorldPosition>25.79970150052145,-80.21539050724346,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{a869c2c3-8704-48da-98ba-140d536e8297}">
+<Descr>Waypoint107</Descr>
+<WaypointID>106</WaypointID>
+<WorldPosition>25.7994290881391,-80.21538428317064,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{659fbafd-cd9f-4f74-9e07-e3ce8b0aaeff}">
+<Descr>Waypoint108</Descr>
+<WaypointID>107</WaypointID>
+<WorldPosition>25.79908575195077,-80.21536929271538,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{13cf45bd-4183-4ec9-bb7a-4c5204dbe8b5}">
+<Descr>Waypoint109</Descr>
+<WaypointID>108</WaypointID>
+<WorldPosition>25.79841936077737,-80.21533833196909,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{19f3c53b-5bd1-4272-a9d4-701f6e663b2d}">
+<Descr>Waypoint110</Descr>
+<WaypointID>109</WaypointID>
+<WorldPosition>25.79761023849585,-80.21530365829064,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{3f564970-ebee-4205-a27f-01fdafd2543a}">
+<Descr>Waypoint111</Descr>
+<WaypointID>110</WaypointID>
+<WorldPosition>25.79659734522208,-80.21525976792066,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{8cd62b61-2718-4121-8e5b-5fd5ab5666c9}">
+<Descr>Waypoint112</Descr>
+<WaypointID>111</WaypointID>
+<WorldPosition>25.7962378161973,-80.21525031523632,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{668f31de-219a-4e55-bb6e-1b74f7db98ad}">
+<Descr>Waypoint113</Descr>
+<WaypointID>112</WaypointID>
+<WorldPosition>25.79525385905065,-80.21520418027123,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{edf5d631-4ba5-4ee3-91c6-12cbd50a72b5}">
+<Descr>Waypoint114</Descr>
+<WaypointID>113</WaypointID>
+<WorldPosition>25.79325462537679,-80.21513102008758,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{eea534b6-f281-49dc-b13d-457c8cb8de37}">
+<Descr>Waypoint115</Descr>
+<WaypointID>114</WaypointID>
+<WorldPosition>25.79050006979154,-80.21507332162639,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{301717a2-1c8e-4f20-86b9-21c930651536}">
+<Descr>Waypoint116</Descr>
+<WaypointID>115</WaypointID>
+<WorldPosition>25.79013681060349,-80.21506811798002,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{205e6b2f-0b30-421d-a8c7-045d6a5b4ae6}">
+<Descr>Waypoint117</Descr>
+<WaypointID>116</WaypointID>
+<WorldPosition>25.78898914503937,-80.21504330270248,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{30b78001-4fd6-45bc-87f9-2f294f4d47f4}">
+<Descr>Waypoint118</Descr>
+<WaypointID>117</WaypointID>
+<WorldPosition>25.78866949100868,-80.21503743391817,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{08b03272-0c3b-451e-a78f-af642a426276}">
+<Descr>Waypoint119</Descr>
+<WaypointID>118</WaypointID>
+<WorldPosition>25.78832212510365,-80.21502178329671,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{ffcf6388-b908-4a7b-b052-11ba7297bb0a}">
+<Descr>Waypoint120</Descr>
+<WaypointID>119</WaypointID>
+<WorldPosition>25.78809718893417,-80.21499485221301,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{9ab5551b-169b-4d51-ae33-2319f056e5ef}">
+<Descr>Waypoint121</Descr>
+<WaypointID>120</WaypointID>
+<WorldPosition>25.78788290257002,-80.21494737417639,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{9f252142-9491-46f8-b02a-dd8f8832e12e}">
+<Descr>Waypoint122</Descr>
+<WaypointID>121</WaypointID>
+<WorldPosition>25.78765251250575,-80.21488104329072,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{9364a766-4e63-4448-97a3-cc1feda7ce76}">
+<Descr>Waypoint123</Descr>
+<WaypointID>122</WaypointID>
+<WorldPosition>25.78742009000665,-80.21478575946726,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{7c7cc20c-0089-4387-a9f4-f263f1b7311c}">
+<Descr>Waypoint124</Descr>
+<WaypointID>123</WaypointID>
+<WorldPosition>25.78715701049036,-80.21463594369961,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{c1571d0b-1104-430a-8c7a-26791f1a35fd}">
+<Descr>Waypoint125</Descr>
+<WaypointID>124</WaypointID>
+<WorldPosition>25.78698647215917,-80.21452720669211,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{2d2bc698-3c65-4624-bf30-e87299e2eeba}">
+<Descr>Waypoint126</Descr>
+<WaypointID>125</WaypointID>
+<WorldPosition>25.78677701839528,-80.21435548586881,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{34615f62-413c-4b2c-a3a0-f0e020ab4d2e}">
+<Descr>Waypoint127</Descr>
+<WaypointID>126</WaypointID>
+<WorldPosition>25.78662187972901,-80.21420691235095,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{dfb6f59c-9229-420c-8577-27fc01e1b01c}">
+<Descr>Waypoint128</Descr>
+<WaypointID>127</WaypointID>
+<WorldPosition>25.78643701981484,-80.21400470620914,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{38c10bbf-a036-43d1-acaa-0f1a04f43fdb}">
+<Descr>Waypoint129</Descr>
+<WaypointID>128</WaypointID>
+<WorldPosition>25.78630082624588,-80.21382480481066,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{c938f58d-6c0f-4fb9-9620-b63212c58fea}">
+<Descr>Waypoint130</Descr>
+<WaypointID>129</WaypointID>
+<WorldPosition>25.78490674947991,-80.21197893115584,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{b99c1cff-8370-4fe7-851b-065ebe204497}">
+<Descr>Waypoint131</Descr>
+<WaypointID>130</WaypointID>
+<WorldPosition>25.78475521837928,-80.21176589538848,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{256ce26e-fa61-4c25-9e64-ae57a3495911}">
+<Descr>Waypoint132</Descr>
+<WaypointID>131</WaypointID>
+<WorldPosition>25.784641393149,-80.21156331326866,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{b0584555-732e-428c-a167-512302b0ebee}">
+<Descr>Waypoint133</Descr>
+<WaypointID>132</WaypointID>
+<WorldPosition>25.7844937419754,-80.21128303470407,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{90028e0c-8c95-4289-8d54-387595ec13ba}">
+<Descr>Waypoint134</Descr>
+<WaypointID>133</WaypointID>
+<WorldPosition>25.7844066149087,-80.21107316830012,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{eea0981f-f5bc-4b7a-9750-c22df20ca165}">
+<Descr>Waypoint135</Descr>
+<WaypointID>134</WaypointID>
+<WorldPosition>25.78431246674007,-80.21075600743943,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{b36e0d82-51b7-4f59-90d2-efc5c8763185}">
+<Descr>Waypoint136</Descr>
+<WaypointID>135</WaypointID>
+<WorldPosition>25.78424159317014,-80.21043486578587,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{c44b4064-c18f-4263-a180-029dd27f512a}">
+<Descr>Waypoint137</Descr>
+<WaypointID>136</WaypointID>
+<WorldPosition>25.78421290134801,-80.21016375995846,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{746fc973-4192-40b8-a53f-39646fb1e4de}">
+<Descr>Waypoint138</Descr>
+<WaypointID>137</WaypointID>
+<WorldPosition>25.78420191571201,-80.20986608687197,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{de437314-0a79-4bd3-8617-d45bdfe09bed}">
+<Descr>Waypoint139</Descr>
+<WaypointID>138</WaypointID>
+<WorldPosition>25.78422186982533,-80.20957469827925,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{ee9b632f-25a1-48b5-959e-2f8572a356f8}">
+<Descr>Waypoint140</Descr>
+<WaypointID>139</WaypointID>
+<WorldPosition>25.7842572997316,-80.20926922706546,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{ccaf5a9f-2674-42b2-964c-0e6dd3f233f7}">
+<Descr>Waypoint141</Descr>
+<WaypointID>140</WaypointID>
+<WorldPosition>25.78439403699104,-80.20835688555846,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{cef56d77-0bcf-40d2-8e05-c16223b273b1}">
+<Descr>Waypoint142</Descr>
+<WaypointID>141</WaypointID>
+<WorldPosition>25.78442893764751,-80.20811351825051,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{9d78b6b6-d560-4a43-b3fe-574098a10361}">
+<Descr>Waypoint143</Descr>
+<WaypointID>142</WaypointID>
+<WorldPosition>25.78460825286724,-80.20687570838722,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{a4364131-e2e0-47dd-baeb-17d503291f4e}">
+<Descr>Waypoint144</Descr>
+<WaypointID>143</WaypointID>
+<WorldPosition>25.78467667287964,-80.20639973529322,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{db5c83da-f60b-4c95-ac43-f2bd5b70a78d}">
+<Descr>Waypoint145</Descr>
+<WaypointID>144</WaypointID>
+<WorldPosition>25.78474284770165,-80.2058720861877,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{60efcddb-018f-4456-a744-204053467646}">
+<Descr>Waypoint146</Descr>
+<WaypointID>145</WaypointID>
+<WorldPosition>25.78477390409569,-80.20549335998635,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{11bca543-5d91-4236-9e33-03c1d0d591b7}">
+<Descr>Waypoint147</Descr>
+<WaypointID>146</WaypointID>
+<WorldPosition>25.78478969098295,-80.20510341500371,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{56961b2a-a55f-48b0-a4a4-047568c95e74}">
+<Descr>Waypoint148</Descr>
+<WaypointID>147</WaypointID>
+<WorldPosition>25.7848065902826,-80.20415345480754,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{67ac2696-108f-4fd8-b3f3-ecfe508a2c5a}">
+<Descr>Waypoint149</Descr>
+<WaypointID>148</WaypointID>
+<WorldPosition>25.78480308287544,-80.20389263419294,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{1768d373-873e-45de-80c5-6e969fc022cc}">
+<Descr>Waypoint150</Descr>
+<WaypointID>149</WaypointID>
+<WorldPosition>25.78479827980012,-80.20363874425691,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{dc31a95d-a296-40c3-9e58-3ef8796895c7}">
+<Descr>Waypoint151</Descr>
+<WaypointID>150</WaypointID>
+<WorldPosition>25.7847805027517,-80.20332973163016,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{3b3d63cf-b542-4e5a-88f9-159255d1da21}">
+<Descr>Waypoint152</Descr>
+<WaypointID>151</WaypointID>
+<WorldPosition>25.78476179977273,-80.20304919656274,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{af9986c8-8313-4f28-94bf-d4584d251dce}">
+<Descr>Waypoint153</Descr>
+<WaypointID>152</WaypointID>
+<WorldPosition>25.78474837763937,-80.20279825043896,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{c18ecb68-89d0-4a6d-9129-0bd1a3a40047}">
+<Descr>Waypoint154</Descr>
+<WaypointID>153</WaypointID>
+<WorldPosition>25.78473133825115,-80.2025426168772,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{f7bb3cbd-b7bd-4baf-9e69-1bdff2ab1148}">
+<Descr>Waypoint155</Descr>
+<WaypointID>154</WaypointID>
+<WorldPosition>25.78470383418789,-80.20193431819027,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{297fe7c3-2408-4d2e-b55d-fa5d09d4dd78}">
+<Descr>Waypoint156</Descr>
+<WaypointID>155</WaypointID>
+<WorldPosition>25.78469782158286,-80.20177115149804,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{e8e54b19-5573-4287-ba6d-7d488fada8d3}">
+<Descr>Waypoint157</Descr>
+<WaypointID>156</WaypointID>
+<WorldPosition>25.78469562578811,-80.20168590362638,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{e5a2ded1-f725-4654-97b8-bf96ad751e25}">
+<Descr>Waypoint158</Descr>
+<WaypointID>157</WaypointID>
+<WorldPosition>25.78470247605694,-80.20118590444781,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{9ea9376f-d465-451a-a51a-502d31de421c}">
+<Descr>Waypoint159</Descr>
+<WaypointID>158</WaypointID>
+<WorldPosition>25.78471630809447,-80.20084530095113,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{9e991c4e-2cf1-4156-87e6-da0b8e935b74}">
+<Descr>Waypoint160</Descr>
+<WaypointID>159</WaypointID>
+<WorldPosition>25.78472865092079,-80.20047914608979,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{05cf5ef3-16d0-46a0-b58c-2939c64a2b2c}">
+<Descr>Waypoint161</Descr>
+<WaypointID>160</WaypointID>
+<WorldPosition>25.78473815990184,-80.20022923928528,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{37729c87-35b0-410e-a355-f1e38f1eac76}">
+<Descr>Waypoint162</Descr>
+<WaypointID>161</WaypointID>
+<WorldPosition>25.78474384164115,-80.19992514845234,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{fbfca888-dd30-41a4-9bb1-1915be7db65b}">
+<Descr>Waypoint163</Descr>
+<WaypointID>162</WaypointID>
+<WorldPosition>25.78475526550245,-80.19963296225505,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{8c1d4542-d170-4e38-8e02-2ca5331d18fd}">
+<Descr>Waypoint164</Descr>
+<WaypointID>163</WaypointID>
+<WorldPosition>25.78475424013273,-80.19938347038648,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{b240e1f1-5ca2-4746-b6b8-b093fa51e7b4}">
+<Descr>Waypoint165</Descr>
+<WaypointID>164</WaypointID>
+<WorldPosition>25.78475040558812,-80.19922524633819,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{1bcdabcc-a7ea-41b0-9ab7-fcc3ee791cb0}">
+<Descr>Waypoint166</Descr>
+<WaypointID>165</WaypointID>
+<WorldPosition>25.78473654239247,-80.19907478457783,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{2159d476-eff5-4cf3-8e65-47a3502ceceb}">
+<Descr>Waypoint167</Descr>
+<WaypointID>166</WaypointID>
+<WorldPosition>25.78470355054181,-80.19884328476579,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{ae1cf43a-eba1-4454-aaba-98b02c8aa263}">
+<Descr>Waypoint168</Descr>
+<WaypointID>167</WaypointID>
+<WorldPosition>25.78465637540068,-80.19862678002883,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{749509b1-0fec-4dee-acfa-ad19977429f9}">
+<Descr>Waypoint169</Descr>
+<WaypointID>168</WaypointID>
+<WorldPosition>25.78458855485808,-80.19837607162536,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{2769a820-86d5-4f3b-86ef-29e3b6f0f303}">
+<Descr>Waypoint170</Descr>
+<WaypointID>169</WaypointID>
+<WorldPosition>25.78452157782914,-80.19821319621771,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{76fbf649-5673-4ee1-8581-9005317387ed}">
+<Descr>Waypoint171</Descr>
+<WaypointID>170</WaypointID>
+<WorldPosition>25.78446113564915,-80.1980597175684,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{5825527d-794d-4eec-8346-d320d7b155ca}">
+<Descr>Waypoint172</Descr>
+<WaypointID>171</WaypointID>
+<WorldPosition>25.78435350046615,-80.19783341833329,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{65dee5b3-cec1-4c66-ac8e-66e5510a4b3a}">
+<Descr>Waypoint173</Descr>
+<WaypointID>172</WaypointID>
+<WorldPosition>25.78424878844253,-80.19767288500404,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{e59ce904-293b-4737-8c76-0943de4d3b24}">
+<Descr>Waypoint174</Descr>
+<WaypointID>173</WaypointID>
+<WorldPosition>25.78414298064087,-80.19751189032567,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{bed85156-1b39-4dae-ab2e-639c76c57891}">
+<Descr>Waypoint175</Descr>
+<WaypointID>174</WaypointID>
+<WorldPosition>25.78397832323909,-80.1973036853135,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{008a6f11-eb70-4f86-84a9-4556837c1322}">
+<Descr>Waypoint176</Descr>
+<WaypointID>175</WaypointID>
+<WorldPosition>25.78385873074001,-80.19717086208014,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{11dba244-6b76-444d-97bd-49876131ef30}">
+<Descr>Waypoint177</Descr>
+<WaypointID>176</WaypointID>
+<WorldPosition>25.78366540538943,-80.19699721510216,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{db9a5633-ae37-4232-b199-dfbff8436218}">
+<Descr>Waypoint178</Descr>
+<WaypointID>177</WaypointID>
+<WorldPosition>25.7835282139212,-80.19689559428295,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{cbc2f771-7c82-4a66-b9a7-66960f6ccfd4}">
+<Descr>Waypoint179</Descr>
+<WaypointID>178</WaypointID>
+<WorldPosition>25.78334825319681,-80.1967723454374,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{0d60cadc-d809-488e-931a-745a82104deb}">
+<Descr>Waypoint180</Descr>
+<WaypointID>179</WaypointID>
+<WorldPosition>25.78317821143986,-80.19667194027915,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{469f7f84-0d0e-44dd-b3ff-0335fcfb7d9a}">
+<Descr>Waypoint181</Descr>
+<WaypointID>180</WaypointID>
+<WorldPosition>25.7829903583696,-80.19658236086376,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{0bd78878-e40c-46d9-82a0-2faafa924ef9}">
+<Descr>Waypoint182</Descr>
+<WaypointID>181</WaypointID>
+<WorldPosition>25.78281664684076,-80.19651890711449,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{ff885445-ccad-4a6e-8b12-df1a25b70b28}">
+<Descr>Waypoint183</Descr>
+<WaypointID>182</WaypointID>
+<WorldPosition>25.78260226578351,-80.19645002067899,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{49eceb26-cf2f-4574-9e1a-6552c212f5de}">
+<Descr>Waypoint184</Descr>
+<WaypointID>183</WaypointID>
+<WorldPosition>25.78237517411986,-80.19641285297266,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{199fe726-5835-4b34-b4eb-38f02a89ea8c}">
+<Descr>Waypoint185</Descr>
+<WaypointID>184</WaypointID>
+<WorldPosition>25.78210803962966,-80.19638342165797,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{abbfaf3a-9b7c-41ee-9e09-1cb37674936d}">
+<Descr>Waypoint186</Descr>
+<WaypointID>185</WaypointID>
+<WorldPosition>25.78193939009993,-80.19637111479982,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{4c7bb56f-cf82-4946-81c0-d7a7d3a9c1fe}">
+<Descr>Waypoint187</Descr>
+<WaypointID>186</WaypointID>
+<WorldPosition>25.78161908618885,-80.19636162360358,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{ea6a1ecd-a711-4284-9e4b-0f923b9580e3}">
+<Descr>Waypoint188</Descr>
+<WaypointID>187</WaypointID>
+<WorldPosition>25.78143113510468,-80.19635397821975,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{1e3f7dca-4ad3-450e-8ace-cda019daf4bd}">
+<Descr>Waypoint189</Descr>
+<WaypointID>188</WaypointID>
+<WorldPosition>25.78040371746206,-80.1963182831953,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{5812b2da-2700-4ab4-8d20-87d1c68df6e4}">
+<Descr>Waypoint190</Descr>
+<WaypointID>189</WaypointID>
+<WorldPosition>25.78012868709368,-80.19630170782042,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{34263250-0a1c-4251-b8b7-43c0f6484fd2}">
+<Descr>Waypoint191</Descr>
+<WaypointID>190</WaypointID>
+<WorldPosition>25.779839345399,-80.19628966506249,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{7e50d5c9-1b17-4972-b5f5-5595cebaf00a}">
+<Descr>Waypoint192</Descr>
+<WaypointID>191</WaypointID>
+<WorldPosition>25.77964498788913,-80.19628657799046,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{d1081913-fe6b-441a-9664-634a219fa91c}">
+<Descr>Waypoint193</Descr>
+<WaypointID>192</WaypointID>
+<WorldPosition>25.77939598457272,-80.19627852031631,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{33cf84d9-9bc0-44cf-afc2-566d3c188d0c}">
+<Descr>Waypoint194</Descr>
+<WaypointID>193</WaypointID>
+<WorldPosition>25.77917398162333,-80.19626967876961,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{5c7396c1-e4a4-41fc-91c8-f19f9a99eb37}">
+<Descr>Waypoint195</Descr>
+<WaypointID>194</WaypointID>
+<WorldPosition>25.7789244945908,-80.19625981188241,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{10ec07a9-fb44-4c79-924e-6ad935e88f40}">
+<Descr>Waypoint196</Descr>
+<WaypointID>195</WaypointID>
+<WorldPosition>25.77864009049252,-80.19624963808816,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{41179686-a73d-411b-a8a0-854e8c41da1f}">
+<Descr>Waypoint197</Descr>
+<WaypointID>196</WaypointID>
+<WorldPosition>25.7783309103784,-80.19623989050899,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{ac9f310d-5ff3-4ca4-be9f-41401c58abf2}">
+<Descr>Waypoint198</Descr>
+<WaypointID>197</WaypointID>
+<WorldPosition>25.77799133115932,-80.19622909354277,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{9fd949fe-785e-49eb-b697-6eae175f4ef1}">
+<Descr>Waypoint199</Descr>
+<WaypointID>198</WaypointID>
+<WorldPosition>25.77768669629594,-80.19621809156236,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{d6872be7-937c-4ace-87cd-214c2d35542e}">
+<Descr>Waypoint200</Descr>
+<WaypointID>199</WaypointID>
+<WorldPosition>25.77745738030302,-80.19620117794022,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{1ba9b9ca-599a-4451-9b45-46f01cb01b7d}">
+<Descr>Waypoint201</Descr>
+<WaypointID>200</WaypointID>
+<WorldPosition>25.77710946445944,-80.1961907556591,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{a6eb8b2e-4235-45f6-ac1a-1c6004fda89f}">
+<Descr>Waypoint202</Descr>
+<WaypointID>201</WaypointID>
+<WorldPosition>25.77684715273804,-80.19618278726291,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{b057db89-0822-434b-8134-cc864c639ebb}">
+<Descr>Waypoint203</Descr>
+<WaypointID>202</WaypointID>
+<WorldPosition>25.77516245122444,-80.19612474714539,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{b5b1d3e2-59bf-410c-83a4-cffa5f18c4ac}">
+<Descr>Waypoint204</Descr>
+<WaypointID>203</WaypointID>
+<WorldPosition>25.77484473435915,-80.19611415896897,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{e1d40073-20e6-4e2f-bea0-b10ecaf29778}">
+<Descr>Waypoint205</Descr>
+<WaypointID>204</WaypointID>
+<WorldPosition>25.77447131678157,-80.19609741348911,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{913a3803-fec5-4cc2-b56a-0fdf9a4c5ea8}">
+<Descr>Waypoint206</Descr>
+<WaypointID>205</WaypointID>
+<WorldPosition>25.77432806326198,-80.19608997085678,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{a3d4dfc6-797c-4380-a40d-06e0b62325a8}">
+<Descr>Waypoint207</Descr>
+<WaypointID>206</WaypointID>
+<WorldPosition>25.77383054241769,-80.1960744931738,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{9fd18663-61ce-4feb-90f3-bf2feada025b}">
+<Descr>Waypoint208</Descr>
+<WaypointID>207</WaypointID>
+<WorldPosition>25.7735703555013,-80.19605909496904,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{3bbc27b9-7d08-473f-ae85-547252aecf13}">
+<Descr>Waypoint209</Descr>
+<WaypointID>208</WaypointID>
+<WorldPosition>25.77332673970582,-80.19603958830463,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{fde6ac56-787d-4085-a213-aeefdcffe0f5}">
+<Descr>Waypoint210</Descr>
+<WaypointID>209</WaypointID>
+<WorldPosition>25.77290318156641,-80.19597837835468,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{8880970c-2de5-4e11-ae1e-49d64e6c2664}">
+<Descr>Waypoint211</Descr>
+<WaypointID>210</WaypointID>
+<WorldPosition>25.77247729712279,-80.19591598299677,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{76f12728-2132-42e4-8953-4c054f3af812}">
+<Descr>Waypoint212</Descr>
+<WaypointID>211</WaypointID>
+<WorldPosition>25.77224933562341,-80.1958785702159,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{b0a13ed8-4fcc-4994-b5b3-f9523fdd679f}">
+<Descr>Waypoint213</Descr>
+<WaypointID>212</WaypointID>
+<WorldPosition>25.77202718805935,-80.19585612015806,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{95a0ef27-ae37-4a54-b511-ea18c0e94087}">
+<Descr>Waypoint214</Descr>
+<WaypointID>213</WaypointID>
+<WorldPosition>25.77180339683134,-80.19582856660953,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{6f85d2cc-9c31-4195-ab2b-021af8639683}">
+<Descr>Waypoint215</Descr>
+<WaypointID>214</WaypointID>
+<WorldPosition>25.77153901845974,-80.19580090864838,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{3829a1c3-dd5b-4786-8b1b-bd3205d8c686}">
+<Descr>Waypoint216</Descr>
+<WaypointID>215</WaypointID>
+<WorldPosition>25.77125617003497,-80.1957842825897,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{8fe447c7-ac90-43b8-9254-e0f81640f6e3}">
+<Descr>Waypoint217</Descr>
+<WaypointID>216</WaypointID>
+<WorldPosition>25.77093023701928,-80.19577537723124,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{475dfebc-77a4-41af-b6d0-2ad43bdb899d}">
+<Descr>Waypoint218</Descr>
+<WaypointID>217</WaypointID>
+<WorldPosition>25.77069152663892,-80.19576358182115,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{1274a67a-d2b4-4fba-9ff1-2bae85ee2654}">
+<Descr>Waypoint219</Descr>
+<WaypointID>218</WaypointID>
+<WorldPosition>25.77020890189717,-80.19574211122445,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{f6a8fba0-8503-4ac8-81e6-de3b30e9fcbb}">
+<Descr>Waypoint220</Descr>
+<WaypointID>219</WaypointID>
+<WorldPosition>25.76996213106684,-80.19573810077881,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{81197c6f-901e-4ce7-8ae9-9e19dd606897}">
+<Descr>Waypoint221</Descr>
+<WaypointID>220</WaypointID>
+<WorldPosition>25.76964796985905,-80.19573078809958,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{e4acdf9f-69a1-44b9-a494-548456ab222c}">
+<Descr>Waypoint222</Descr>
+<WaypointID>221</WaypointID>
+<WorldPosition>25.76929683118692,-80.19571962015212,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{1e684ecf-a08a-46f2-bdd2-f704ee240fea}">
+<Descr>Waypoint223</Descr>
+<WaypointID>222</WaypointID>
+<WorldPosition>25.76913600171221,-80.19571742587914,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{550e4a8a-4c3b-43b4-b80f-0fa151492447}">
+<Descr>Waypoint224</Descr>
+<WaypointID>223</WaypointID>
+<WorldPosition>25.76892479482521,-80.19570626408895,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{4867e1a7-4a62-476c-a2f2-4b38543f1e23}">
+<Descr>Waypoint225</Descr>
+<WaypointID>224</WaypointID>
+<WorldPosition>25.76870553933097,-80.19569537734655,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{8cceca7c-9bac-4c5b-bd98-c944b419f848}">
+<Descr>Waypoint226</Descr>
+<WaypointID>225</WaypointID>
+<WorldPosition>25.76843095018089,-80.19569041529041,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{0a1d7487-0f53-40da-bd04-44d333f38813}">
+<Descr>Waypoint227</Descr>
+<WaypointID>226</WaypointID>
+<WorldPosition>25.76820822984727,-80.19568118274972,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{fca4ba8c-5efb-4301-9d4d-92a4ecf8da0b}">
+<Descr>Waypoint228</Descr>
+<WaypointID>227</WaypointID>
+<WorldPosition>25.76796400986623,-80.1956691790777,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{dec60317-0653-4254-9848-9f8709932965}">
+<Descr>Waypoint229</Descr>
+<WaypointID>228</WaypointID>
+<WorldPosition>25.76769256513908,-80.19566087292726,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{94769f9c-fd40-4b01-8ddc-63420aaa17b7}">
+<Descr>Waypoint230</Descr>
+<WaypointID>229</WaypointID>
+<WorldPosition>25.76749548936245,-80.19565268677958,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{d11978ee-3ea8-4ec9-a591-99035f1c6fc2}">
+<Descr>Waypoint231</Descr>
+<WaypointID>230</WaypointID>
+<WorldPosition>25.76727563197055,-80.19564647446991,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{e9483711-3cf8-48cc-b210-e405c509c982}">
+<Descr>Waypoint232</Descr>
+<WaypointID>231</WaypointID>
+<WorldPosition>25.76710320887144,-80.19563669261738,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{d554c78e-bf30-4e36-9465-2e7875ac0b9c}">
+<Descr>Waypoint233</Descr>
+<WaypointID>232</WaypointID>
+<WorldPosition>25.76696215312014,-80.19563618778996,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{030573ba-8a64-45d9-904a-81dccaf30272}">
+<Descr>Waypoint234</Descr>
+<WaypointID>233</WaypointID>
+<WorldPosition>25.76673691496291,-80.19562139572133,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{4baa31e8-d367-4a72-982b-7a5c74312427}">
+<Descr>Waypoint235</Descr>
+<WaypointID>234</WaypointID>
+<WorldPosition>25.76653816812784,-80.19561473088109,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{91fbbc8b-338f-4896-b49c-0a6b7a91b685}">
+<Descr>Waypoint236</Descr>
+<WaypointID>235</WaypointID>
+<WorldPosition>25.76637076866494,-80.19560650621146,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{9c45a928-6527-418f-9f61-e106e9503d40}">
+<Descr>Waypoint237</Descr>
+<WaypointID>236</WaypointID>
+<WorldPosition>25.76620646256295,-80.1955965705899,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{b2fcea90-0739-40fc-977e-b15e3210e472}">
+<Descr>Waypoint238</Descr>
+<WaypointID>237</WaypointID>
+<WorldPosition>25.76602095509471,-80.19558926394197,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{07d8a540-431b-4c99-8bac-3c1319d13237}">
+<Descr>Waypoint239</Descr>
+<WaypointID>238</WaypointID>
+<WorldPosition>25.76583540607527,-80.19557245167958,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{7b6024a8-c646-40b5-8116-be331e41335c}">
+<Descr>Waypoint240</Descr>
+<WaypointID>239</WaypointID>
+<WorldPosition>25.76566007634301,-80.19556260536174,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{a255a086-5d85-469a-91fd-c7f6ba103fa4}">
+<Descr>Waypoint241</Descr>
+<WaypointID>240</WaypointID>
+<WorldPosition>25.76549604872638,-80.19556055915326,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{8ab9b60a-c596-47d0-b111-674edbf88d74}">
+<Descr>Waypoint242</Descr>
+<WaypointID>241</WaypointID>
+<WorldPosition>25.76516815530958,-80.1955456396753,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{52771ee5-a330-4fe3-9b63-244532b284a9}">
+<Descr>Waypoint243</Descr>
+<WaypointID>242</WaypointID>
+<WorldPosition>25.76495640132313,-80.19554183168773,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{0cf6f956-6996-4430-94f8-12f108b05380}">
+<Descr>Waypoint244</Descr>
+<WaypointID>243</WaypointID>
+<WorldPosition>25.76471651005851,-80.19553954794698,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{e2f7fd75-c2f6-461a-a3c8-af1e67b8534d}">
+<Descr>Waypoint245</Descr>
+<WaypointID>244</WaypointID>
+<WorldPosition>25.76450379988168,-80.19553872771094,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{897a7410-e4c9-4ace-8c11-657a43a0d8d1}">
+<Descr>Waypoint246</Descr>
+<WaypointID>245</WaypointID>
+<WorldPosition>25.76438556955011,-80.19553274894496,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{9682b9d4-800b-4ca7-809e-7c3a30b9aaa9}">
+<Descr>Waypoint247</Descr>
+<WaypointID>246</WaypointID>
+<WorldPosition>25.76322180501041,-80.19551361599439,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{02b64295-568a-47e5-b579-9c0b119da043}">
+<Descr>Waypoint248</Descr>
+<WaypointID>247</WaypointID>
+<WorldPosition>25.76300885472059,-80.19551429781725,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{78872360-c010-4198-b264-0c3eaaf4322f}">
+<Descr>Waypoint249</Descr>
+<WaypointID>248</WaypointID>
+<WorldPosition>25.7628133680166,-80.19551230875496,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{b0399687-51c3-4c7e-ac09-d6604c1c8d17}">
+<Descr>Waypoint250</Descr>
+<WaypointID>249</WaypointID>
+<WorldPosition>25.76261351062924,-80.19550934589222,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{5e8d366e-517a-479a-b984-22691daaede8}">
+<Descr>Waypoint251</Descr>
+<WaypointID>250</WaypointID>
+<WorldPosition>25.76244292192275,-80.19550845142898,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{208df1d1-8325-4776-b452-81994b96601f}">
+<Descr>Waypoint252</Descr>
+<WaypointID>251</WaypointID>
+<WorldPosition>25.76231003589658,-80.19551696009553,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{3b579c4e-e468-4665-8410-3adff1e1a503}">
+<Descr>Waypoint253</Descr>
+<WaypointID>252</WaypointID>
+<WorldPosition>25.76212602227742,-80.19552457835205,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{fad173e2-e2bc-4518-befb-700af186d7f0}">
+<Descr>Waypoint254</Descr>
+<WaypointID>253</WaypointID>
+<WorldPosition>25.76200962538078,-80.19553297086685,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{314bb0fb-59f1-43e4-b084-d1bebe137602}">
+<Descr>Waypoint255</Descr>
+<WaypointID>254</WaypointID>
+<WorldPosition>25.76188384592701,-80.19555218195457,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{cda97734-547c-4777-be93-3066eafe4656}">
+<Descr>Waypoint256</Descr>
+<WaypointID>255</WaypointID>
+<WorldPosition>25.76174638528238,-80.19557133025199,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{1fd75eff-b4d5-423e-aec7-59fe530d5467}">
+<Descr>Waypoint257</Descr>
+<WaypointID>256</WaypointID>
+<WorldPosition>25.76160887539436,-80.19559372819907,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{144ce0fa-bfc3-4b0f-a01c-c1434a470485}">
+<Descr>Waypoint258</Descr>
+<WaypointID>257</WaypointID>
+<WorldPosition>25.76144924573261,-80.19563405666455,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{7d96c572-7352-415f-8b95-882d5e03b088}">
+<Descr>Waypoint259</Descr>
+<WaypointID>258</WaypointID>
+<WorldPosition>25.76128510855235,-80.19567492154719,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{a22576c5-c06c-4ee1-b409-d810448faded}">
+<Descr>Waypoint260</Descr>
+<WaypointID>259</WaypointID>
+<WorldPosition>25.76109629684715,-80.1957296187728,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{09ceeadb-3ac5-449b-84fa-b7f9cae57ff0}">
+<Descr>Waypoint261</Descr>
+<WaypointID>260</WaypointID>
+<WorldPosition>25.76098499264248,-80.19576829111041,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{a6904171-5763-48c3-aec3-79cf6271c03e}">
+<Descr>Waypoint262</Descr>
+<WaypointID>261</WaypointID>
+<WorldPosition>25.76081622249647,-80.19584127824162,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{f1e1dacd-b6bf-4f91-84b1-72610781aa5b}">
+<Descr>Waypoint263</Descr>
+<WaypointID>262</WaypointID>
+<WorldPosition>25.76065884529579,-80.19591532651488,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{a39e9500-bf4c-4314-99af-33b199784475}">
+<Descr>Waypoint264</Descr>
+<WaypointID>263</WaypointID>
+<WorldPosition>25.7604938221521,-80.19599403664525,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{8503d54d-0e94-423c-9bd7-79b2a3c4885f}">
+<Descr>Waypoint265</Descr>
+<WaypointID>264</WaypointID>
+<WorldPosition>25.76033446130503,-80.19608656217115,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{d3adbd47-e8de-4949-b8fc-b58f00e3b144}">
+<Descr>Waypoint266</Descr>
+<WaypointID>265</WaypointID>
+<WorldPosition>25.76015472353551,-80.19619745917942,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{e3f60867-cbb3-4f8e-9509-4933d0535aa8}">
+<Descr>Waypoint267</Descr>
+<WaypointID>266</WaypointID>
+<WorldPosition>25.75994325418432,-80.19634499538648,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{730e1598-5b4b-4bdb-87ba-59f4ed5d0aa9}">
+<Descr>Waypoint268</Descr>
+<WaypointID>267</WaypointID>
+<WorldPosition>25.75979146212694,-80.19646088172826,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{c7608694-4fd8-4eac-95a1-8162c6394a33}">
+<Descr>Waypoint269</Descr>
+<WaypointID>268</WaypointID>
+<WorldPosition>25.75963669440801,-80.19659039065391,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{e6c0c5c7-bcdc-44c2-8532-4560c5191176}">
+<Descr>Waypoint270</Descr>
+<WaypointID>269</WaypointID>
+<WorldPosition>25.7594936890512,-80.19671888498246,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{fcf4ea88-3a1c-41ae-adf7-17830c1c212e}">
+<Descr>Waypoint271</Descr>
+<WaypointID>270</WaypointID>
+<WorldPosition>25.75933050222584,-80.19688423719755,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{6b382949-d8d8-4b93-b55d-88671ccaf870}">
+<Descr>Waypoint272</Descr>
+<WaypointID>271</WaypointID>
+<WorldPosition>25.75921866611759,-80.19700714261207,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{663f3652-6ccc-4d2c-b545-34c5feab29b2}">
+<Descr>Waypoint273</Descr>
+<WaypointID>272</WaypointID>
+<WorldPosition>25.75910922329449,-80.19713080667927,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{64fbc8c6-c3cf-4d78-b99f-02f0a97120f9}">
+<Descr>Waypoint274</Descr>
+<WaypointID>273</WaypointID>
+<WorldPosition>25.75901437427464,-80.19725314775408,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{d4559f8f-c178-440f-8a11-76e232893a15}">
+<Descr>Waypoint275</Descr>
+<WaypointID>274</WaypointID>
+<WorldPosition>25.75886678986061,-80.19745854214112,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{f107c954-6323-438a-ab40-9b9e2ca4564f}">
+<Descr>Waypoint276</Descr>
+<WaypointID>275</WaypointID>
+<WorldPosition>25.75872983999382,-80.19764839582297,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{32a50882-aa65-4c54-b3d6-17315f44205b}">
+<Descr>Waypoint277</Descr>
+<WaypointID>276</WaypointID>
+<WorldPosition>25.75859390170775,-80.19784333578002,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{7a7d15c2-f644-40db-9cb7-9549d6df365a}">
+<Descr>Waypoint278</Descr>
+<WaypointID>277</WaypointID>
+<WorldPosition>25.75841029869056,-80.19811541404046,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{655c0d03-a012-44e1-b6b1-a867ce923207}">
+<Descr>Waypoint279</Descr>
+<WaypointID>278</WaypointID>
+<WorldPosition>25.75811332937083,-80.19854130661264,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{6387a477-d693-473b-9126-3d4719e1470d}">
+<Descr>Waypoint280</Descr>
+<WaypointID>279</WaypointID>
+<WorldPosition>25.75790531241528,-80.19884584097152,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{5df8caef-f765-4a66-88b6-d3ea8a959f63}">
+<Descr>Waypoint281</Descr>
+<WaypointID>280</WaypointID>
+<WorldPosition>25.75768639686001,-80.19916827988627,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{868c62c5-093c-4752-a8b1-e3f6a168b27b}">
+<Descr>Waypoint282</Descr>
+<WaypointID>281</WaypointID>
+<WorldPosition>25.75750504675038,-80.19943049658991,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{639600c6-fd2f-4778-a7c0-bf3f9ca2bb2a}">
+<Descr>Waypoint283</Descr>
+<WaypointID>282</WaypointID>
+<WorldPosition>25.75732273437225,-80.19970652692696,0</WorldPosition>
+</Waypoint>
+<Waypoint InstanceId = "{dfecc496-8745-456f-8f29-9260825cfa9d}">
+<Descr>Waypoint284</Descr>
+<WaypointID>283</WaypointID>
+<WorldPosition>25.75685607159796,-80.20037535849005,0</WorldPosition>
+</Waypoint>
+
+      </WaypointList>
+      </ParameterAI>
+    </SimContain.Container>
+
+  </WorldBase.Flight>
+</SimBase.Document>

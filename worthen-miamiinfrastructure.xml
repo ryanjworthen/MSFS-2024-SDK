@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetPackage Version="1.0.0">
+	<ItemSettings>
+		<ContentType>SCENERY</ContentType>
+		<Title>miamiinfrastructure</Title>
+		<Manufacturer/>
+		<Creator>Worthen</Creator>
+	</ItemSettings>
+	<Flags>
+		<VisibleInStore>false</VisibleInStore>
+		<CanBeReferenced>false</CanBeReferenced>
+	</Flags>
+	<AssetGroups>
+		<AssetGroup Name="ContentInfo">
+			<Type>Copy</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageDefinitions\worthen-miamiinfrastructure\ContentInfo\</AssetDir>
+			<OutputDir>ContentInfo\worthen-miamiinfrastructure\</OutputDir>
+		</AssetGroup>
+		<AssetGroup Name="MetrorailCarEnd">
+			<Type>SimObject</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageSources\SimObjects\GroundVehicles\MetrorailCarEnd\</AssetDir>
+			<OutputDir>SimObjects\GroundVehicles\MetrorailCarEnd\</OutputDir>
+		</AssetGroup>
+		<AssetGroup Name="MetrorailCarMid">
+			<Type>SimObject</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageSources\SimObjects\GroundVehicles\MetrorailCarMid\</AssetDir>
+			<OutputDir>SimObjects\GroundVehicles\MetrorailCarMid\</OutputDir>
+		</AssetGroup>
+		<AssetGroup Name="MetrorailRootTrain">
+			<Type>SimObject</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageSources\SimObjects\GroundVehicles\MetrorailRootTrain\</AssetDir>
+			<OutputDir>SimObjects\GroundVehicles\MetrorailRootTrain\</OutputDir>
+		</AssetGroup>
+		<AssetGroup Name="metrorailservice">
+			<Type>WorldScript</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageSources\Scenarii\MIA_Metro\</AssetDir>
+			<OutputDir>Scenarii\miamiinfrastructure\metrorailservice\</OutputDir>
+		</AssetGroup>
+		<AssetGroup Name="miamiinfrastructuremodellib">
+			<Type>ModelLib</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageSources\miamiinfrastructure-modelLib\</AssetDir>
+			<OutputDir>scenery/global/scenery\</OutputDir>
+		</AssetGroup>
+		<AssetGroup Name="miamiinfrastructurescene">
+			<Type>BGL</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageSources\scene\</AssetDir>
+			<OutputDir>scenery\world\scenery\</OutputDir>
+		</AssetGroup>
+	</AssetGroups>
+</AssetPackage>
+
