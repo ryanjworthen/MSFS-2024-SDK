@@ -1,0 +1,23 @@
+# Notification routing. Channels are enabled by the presence of their environment variables.
+#   email:   SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASSWORD, NOTIFY_EMAIL_TO (comma separated), NOTIFY_EMAIL_FROM
+#   slack:   SLACK_WEBHOOK_URL
+#   ntfy:    NTFY_TOPIC (and optional NTFY_SERVER, NTFY_TOKEN)   <- free push notifications to your phone
+#   sms:     TWILIO_ACCOUNT_SID, TWILIO_AUTH_TOKEN, TWILIO_FROM, NOTIFY_SMS_TO
+#   desktop: no configuration (macOS osascript / Linux notify-send), local runs only
+
+routes:
+  code_red:      [ntfy, sms, slack, email, desktop]     # everything, immediately, repeated once after 2 hours if unacknowledged
+  ready_to_fill: [ntfy, slack, email, desktop]          # EXCELLENT fit: package generated, awaiting your submit click
+  filled:        [ntfy, slack, email, desktop]          # browser parked on the review page
+  digest:        [email, slack]                         # daily roll-up
+  followup_due:  [ntfy, email]
+  error:         [email]
+
+digest:
+  hour_local: 8          # send once per day after this hour (local time of the runner)
+  timezone: America/New_York
+  include_strong: true   # STRONG-tier postings are listed for a manual override, never auto-applied
+
+code_red:
+  repeat_after_minutes: 120
+  attach_brief: true

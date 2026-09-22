@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- macOS launchd job: every 2 hours. Install:
+     cp scripts/com.msl-autopilot.cycle.plist ~/Library/LaunchAgents/ && launchctl load ~/Library/LaunchAgents/com.msl-autopilot.cycle.plist
+     Edit the two paths first. -->
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.msl-autopilot.cycle</string>
+  <key>ProgramArguments</key>
+  <array><string>/bin/bash</string><string>/Users/YOURNAME/msl-autopilot/scripts/run_local.sh</string></array>
+  <key>StartInterval</key><integer>7200</integer>
+  <key>RunAtLoad</key><true/>
+  <key>StandardOutPath</key><string>/Users/YOURNAME/msl-autopilot/state/launchd.out</string>
+  <key>StandardErrorPath</key><string>/Users/YOURNAME/msl-autopilot/state/launchd.err</string>
+</dict>
+</plist>

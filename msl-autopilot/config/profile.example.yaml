@@ -1,0 +1,134 @@
+# Copy to config/profile.yaml (gitignored) and fill in. This file is the source of truth for every
+# form field that must be exact: names, contact details, dates, degrees, employers.
+# Anything you leave blank is reported as "needs human" instead of guessed.
+
+identity:
+  first_name: "Ryan"
+  middle_name: "J."
+  last_name: "Worthen"
+  preferred_name: ""
+  suffix: "PhD"
+  pronouns: ""
+
+contact:
+  email: "you@example.com"
+  phone: "+1 305 555 0100"
+  phone_type: "Mobile"
+  address_line1: ""
+  address_line2: ""
+  city: "Miami"
+  state: "Florida"
+  state_code: "FL"
+  postal_code: ""
+  country: "United States of America"
+  linkedin: "https://www.linkedin.com/in/your-handle/"
+  website: ""
+  other_profiles:
+    - "https://orcid.org/0000-0000-0000-0000"
+    - "https://scholar.google.com/citations?user=XXXX"
+
+eligibility:
+  work_authorization: "Authorized to work in the United States for any employer"
+  requires_sponsorship: false
+  citizenship: "US Citizen"
+  age_18_plus: true
+  previously_employed_by_target: false
+  relatives_at_target: false
+  non_compete: false
+  background_check_consent: true
+  drug_screen_consent: true
+  drivers_license: true
+  willing_to_travel_percent: 60
+  willing_to_relocate: "Only for an exceptional role with relocation support"
+  remote_preference: "Field-based or remote"
+  start_availability: "Two weeks from offer"
+  salary_expectation: "180,000 to 190,000 USD base, flexible within the posted range given leveling"
+
+voluntary_self_identification:
+  gender: "Decline to self-identify"
+  ethnicity: "Decline to self-identify"
+  veteran_status: "I am not a protected veteran"
+  disability_status: "I do not want to answer"
+
+education:
+  - institution: "University of Miami Miller School of Medicine"
+    degree: "Doctor of Philosophy (PhD)"
+    field: "Neuroscience"
+    start: "2015-07"
+    end: "2020-12"
+    gpa: "3.91"
+    city: "Miami"
+    state: "FL"
+    country: "United States of America"
+    honors: "Award of Academic Merit"
+  - institution: "University of North Carolina at Chapel Hill"
+    degree: "Bachelor of Science (BS)"
+    field: "Biology; second major Spanish; minor Chemistry"
+    start: "2004-08"
+    end: "2008-12"
+    gpa: "3.43"
+    city: "Chapel Hill"
+    state: "NC"
+    country: "United States of America"
+    honors: "Dean's List (five semesters); Alpha Epsilon Delta"
+
+employment:
+  - employer: "Multiple clients (confidential)"
+    title: "Expert AI Reasoning Consultant (Neuroscience and Neuropsychiatry)"
+    start: "2025-08"
+    end: ""
+    current: true
+    city: "Miami"
+    state: "FL"
+    country: "United States of America"
+    summary: "Design, evaluate, and improve frontier AI model reasoning in neuroscience and neuropsychiatry; author structured case reports on mechanistic explanation."
+  - employer: "Integer Holdings and ConMed Corporation"
+    title: "Senior Clinical Affairs Specialist and Lead Specialist Medical Writer, Global Clinical and Regulatory Affairs"
+    start: "2021-06"
+    end: "2024-03"
+    current: false
+    city: "Miami"
+    state: "FL"
+    country: "United States of America"
+    summary: "EU MDR clinical evaluation (CEP, CER, SSCP, PMS, PSUR, PMCF); HCP education through advisory boards and KOL engagement; notified body interface."
+  - employer: "University of Miami Miller School of Medicine"
+    title: "Postdoctoral Associate and Graduate Research Assistant, Department of Psychiatry and Behavioral Sciences"
+    start: "2015-07"
+    end: "2021-07"
+    current: false
+    city: "Miami"
+    state: "FL"
+    country: "United States of America"
+    summary: "Neuroinflammation and major depressive disorder in mouse models; six publications, two first-author; graduate teaching."
+  - employer: "PharmSource Intelligence (GlobalData)"
+    title: "Senior Research Analyst"
+    start: "2010-07"
+    end: "2015-07"
+    current: false
+    city: "Fairfax"
+    state: "VA"
+    country: "United States of America"
+    summary: "Pharma and device industry analysis; Medical Devices and Diagnostics edition lead; CRO and CMO market intelligence."
+  - employer: "University of North Carolina School of Medicine"
+    title: "Research Technician and Undergraduate Researcher, Brenman Lab"
+    start: "2006-05"
+    end: "2009-06"
+    current: false
+    city: "Chapel Hill"
+    state: "NC"
+    country: "United States of America"
+    summary: "Drosophila model of neurodegeneration; two publications."
+
+languages:
+  - {language: "English", proficiency: "Native"}
+  - {language: "Spanish", proficiency: "Fluent (professional; former medical interpreter)"}
+
+references:
+  policy: "Available upon request"
+  people: []   # add {name, title, organization, email, phone, relationship} entries only if you want them auto-filled
+
+documents:
+  resume: "corpus/cv/Ryan_Worthen_CV.pdf"
+  cover_letter_template: "corpus/templates/cover_letter_master.md"
+
+how_did_you_hear: "Company careers site"

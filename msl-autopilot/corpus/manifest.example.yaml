@@ -1,0 +1,69 @@
+# Corpus manifest. Copy to corpus/manifest.yaml and adjust paths to match your files.
+# role:      what the document IS (drives how the dossier compiler treats it)
+# priority:  1 = read first and weighted most; 3 = supporting
+# use_for:   fit | cover_letter | free_text | form_fill | interview | territory
+documents:
+  - path: cv/*
+    title: Curriculum vitae
+    role: cv
+    priority: 1
+    use_for: [fit, cover_letter, free_text, form_fill, interview]
+    notes: Master CV. Employment dates and titles here are authoritative unless profile.yaml says otherwise.
+  - path: transcripts/*
+    title: Academic transcripts
+    role: transcript
+    priority: 2
+    use_for: [fit, form_fill]
+    notes: Course-level evidence for neuroscience, pharmacology, statistics, Spanish. GPA by degree.
+  - path: dissertation/*
+    title: Doctoral dissertation
+    role: dissertation
+    priority: 2
+    use_for: [fit, cover_letter, free_text, interview]
+    notes: Mechanistic depth on neuroinflammation and MDD; methods; statistics; committee.
+  - path: publications/*
+    title: Peer-reviewed publications
+    role: publication
+    priority: 2
+    use_for: [fit, cover_letter, free_text, interview]
+    notes: One file per paper. First-author papers weighted most.
+  - path: positioning/*
+    title: Positioning brief and 90-day plan
+    role: positioning
+    priority: 1
+    use_for: [cover_letter, free_text, interview, territory]
+    notes: The candidate's own strategic narrative. Reuse its claims and structure.
+  - path: territory/*
+    title: South Florida territory analysis
+    role: territory
+    priority: 1
+    use_for: [cover_letter, territory, interview]
+    notes: Interactive map (HTML) with account dossiers; the embedded ACCOUNTS data is preserved on ingest.
+  - path: answers/*
+    title: Answer bank and STAR stories
+    role: answers
+    priority: 1
+    use_for: [free_text, form_fill, interview]
+    notes: Pre-written answers to common application questions, in the candidate's voice. Highest-leverage file for free-text fields.
+  - path: writing_samples/*
+    title: Writing samples
+    role: writing_sample
+    priority: 3
+    use_for: [free_text]
+    notes: Style calibration only.
+  - path: recommendations/*
+    title: Recommendation letters and evaluations
+    role: recommendation
+    priority: 3
+    use_for: [fit, interview]
+  - path: certifications/*
+    title: Certificates and training records
+    role: certification
+    priority: 3
+    use_for: [fit, form_fill]
+  - path: voice/*
+    title: Voice and style guide
+    role: voice
+    priority: 1
+    use_for: [cover_letter, free_text]
+    notes: Punctuation rules (no em or en dashes), register, vocabulary to avoid.

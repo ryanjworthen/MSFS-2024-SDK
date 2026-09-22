@@ -1,0 +1,196 @@
+# Fit rubric. Everything the pre-screen and the LLM scorer use to decide what deserves the candidate's time.
+# Edit freely; no code changes needed. Patterns are case-insensitive regular expressions.
+
+candidate_constraints:
+  home_base: "Miami, Florida (downtown)"
+  geography_preference: "Florida first; Southeast or US-remote acceptable; relocation only for an exceptional role and only if the posting states relocation support"
+  work_mode: "field-based or remote"
+  travel_tolerance: "up to 60 percent, overnight travel routine"
+  seniority_target: "individual contributor: MSL, Senior MSL, Associate MSL, Field Medical Advisor, Regional Medical Scientist, and the adjacent entry routes"
+  therapeutic_focus: "psychiatry, neuroscience, CNS, neurology with neuropsychiatric indications; other therapeutic areas acceptable only for adjacent roles or for MSL roles with explicit entry-level language"
+
+excellent_definition: >
+  EXCELLENT means a hiring manager would shortlist this candidate from the dossier alone: every stated required
+  qualification is met or the posting itself waives it with alternative language; the geography is Florida, a Southeast
+  region that includes Florida, or US-remote; the role is an individual-contributor position in an accepted role family;
+  and the candidate's background is not merely eligible but distinctive for the posting (mechanism-level neuroscience,
+  regulated clinical writing under audit, KOL and advisory-board education already performed, fluent Spanish in a
+  Spanish-dominant territory). Anything short of that is STRONG at best, and STRONG is not applied to.
+
+role_families:
+  msl:
+    base_score: 45
+    title_patterns:
+      - "medical science liaison"
+      - "\\bmsl\\b"
+      - "field medical (advisor|director|scientist|liaison|lead|manager|specialist)"
+      - "regional medical (scientist|liaison|advisor|director)"
+      - "clinical science liaison"
+      - "scientific liaison"
+      - "medical liaison"
+      - "therapeutic (area )?liaison"
+      - "medical affairs (manager|specialist|lead).*field"
+      - "clinical (trial|research) liaison"
+  medical_affairs_adjacent:
+    base_score: 35
+    title_patterns:
+      - "medical information"
+      - "medical communications?"
+      - "scientific (affairs|communications?|writer)"
+      - "medical (writer|writing)"
+      - "publications? (manager|specialist|lead)"
+      - "medical education"
+      - "medical affairs"
+      - "scientific (engagement|exchange)"
+      - "medical (director|advisor)"
+  clinical_regulatory_affairs:
+    base_score: 40
+    title_patterns:
+      - "clinical (affairs|evaluation)"
+      - "clinical evaluation (report|specialist|writer|manager)"
+      - "\\bcer\\b"
+      - "post-?market (clinical|surveillance)"
+      - "\\bpmcf\\b"
+      - "\\bmdr\\b"
+      - "clinical (regulatory|scientific) (writer|specialist|manager)"
+      - "regulatory (medical )?writer"
+      - "clinical (scientist|specialist|manager)"
+  scientific_communication:
+    base_score: 30
+    title_patterns:
+      - "neuroscience (expert|consultant|specialist|subject matter)"
+      - "subject matter expert"
+      - "scientific (consultant|advisor|reviewer)"
+      - "(ai|model) (trainer|training|evaluator|evaluation).*(science|neuro|medical|clinical)"
+      - "(science|neuro|medical|clinical).*(ai|model) (trainer|training|evaluator)"
+      - "medical (reviewer|content)"
+
+hard_reject:
+  title_patterns:
+    - "\\bsales\\b"
+    - "sales (representative|specialist|manager|director)"
+    - "account (executive|manager)"
+    - "territory (manager|business)"
+    - "\\bnurse\\b|\\brn\\b|\\bnp\\b|nurse practitioner"
+    - "\\bpharmacist\\b|\\bpharmd\\b"
+    - "physician|\\bmd\\b only"
+    - "\\bintern(ship)?\\b|\\bco-?op\\b"
+    - "vice president|\\bvp\\b|\\bsvp\\b|chief|head of"
+    - "oncology|hematology|hemophilia|immunology|dermatology|ophthalmolog|cardiolog|nephrolog|vaccine|infectious|hiv\\b|hepat|gastro|rheumat|pulmon|endocrin|diabet|obesity|women's health|urolog"
+  description_patterns:
+    - "must (be|hold) (a )?(licensed|board[- ]certified) (physician|pharmacist|nurse)"
+    - "pharm\\.?d\\.? (is )?required"
+    - "(minimum|at least) (of )?(5|6|7|8|9|10)\\+? years? (of )?(msl|medical science liaison|field medical) experience"
+    - "security clearance"
+
+therapeutic_area:
+  patterns:
+    - "psychiatr"
+    - "neuroscienc"
+    - "neurolog"
+    - "\\bcns\\b"
+    - "schizophreni"
+    - "bipolar"
+    - "depress"
+    - "\\bmdd\\b"
+    - "\\btrd\\b"
+    - "\\bptsd\\b"
+    - "anxiety"
+    - "alzheimer"
+    - "dementia"
+    - "agitation"
+    - "parkinson"
+    - "tardive"
+    - "movement disorder"
+    - "\\badhd\\b"
+    - "epilep|seizure"
+    - "migraine"
+    - "narcolep|sleep|insomnia"
+    - "addiction|substance use|opioid use|alcohol use"
+    - "neuroinflamm|neuroimmun"
+    - "mental health|behavioral health|behavioural health"
+    - "postpartum"
+    - "long-acting injectable|\\blai\\b"
+
+geography:
+  south_florida_patterns:
+    - "south florida"
+    - "\\bmiami\\b"
+    - "fort lauderdale|ft\\.? lauderdale"
+    - "west palm|palm beach|boca raton|delray|boynton|jupiter"
+    - "broward|miami-dade|dade county"
+    - "hollywood, fl|coral gables|doral|hialeah|weston|davie|plantation|pompano|deerfield|homestead|kendall"
+  florida_patterns:
+    - "\\bflorida\\b"
+    - ",\\s*fl\\b"
+    - "\\bfl\\b"
+    - "\\btampa\\b|orlando|jacksonville|tallahassee|gainesville|naples|sarasota|fort myers|ft\\.? myers|pensacola|daytona|melbourne, fl|st\\.? petersburg|clearwater|treasure coast|florida keys|key west"
+  southeast_patterns:
+    - "southeast(ern)?\\b"
+    - "south ?east region"
+    - "\\bse region\\b"
+    - "gulf coast"
+    - "florida/?georgia|fl/?ga\\b|ga/?fl\\b"
+    - "carolinas? and florida|georgia and florida|alabama and florida"
+    - "region.*florida|florida.*region"
+  remote_patterns:
+    - "\\bremote\\b"
+    - "work from home|home-?based|field-?based|virtual"
+    - "united states|\\busa\\b|\\bus\\b|nationwide|national"
+  non_us_patterns:
+    - "\\b(canada|toronto|montreal|vancouver|united kingdom|\\buk\\b|london|ireland|dublin|germany|france|spain|italy|switzerland|netherlands|belgium|denmark|sweden|norway|finland|poland|australia|sydney|japan|tokyo|china|shanghai|beijing|india|mumbai|bangalore|singapore|korea|brazil|mexico|argentina|israel|dubai|\\buae\\b|saudi)\\b"
+  acceptable: [florida, southeast, remote_us, unknown]
+  acceptable_llm: [florida, southeast_including_florida, remote_us, unknown]
+
+experience:
+  entry_ok_patterns:
+    - "0\\s*(-|to)\\s*[1-3]\\s*years"
+    - "(one|1)\\s*(-|to)\\s*(two|2|three|3)\\s*years"
+    - "or (relevant|equivalent|comparable) (clinical|medical|research|scientific|industry)"
+    - "(equivalent|relevant) experience (may be|will be|is) (considered|accepted)"
+    - "entry[- ]level|associate msl|associate medical science liaison|msl i\\b"
+    - "new to (field medical|the msl role|industry)"
+    - "recent (phd|pharmd|doctorate)|post-?doc(toral)? (fellow|experience)"
+    - "no (prior )?msl experience (required|necessary)"
+  experience_required_patterns:
+    - "(minimum|at least|requires?)\\s*(of\\s*)?[2-9]\\+?\\s*years?\\s*(of\\s*)?(prior\\s*)?(msl|medical science liaison|field medical|field-based medical)"
+    - "[2-9]\\+?\\s*years?\\s*(of\\s*)?(msl|medical science liaison|field medical) experience (is )?required"
+    - "prior (msl|medical science liaison|field medical) experience (is )?required"
+    - "must have (prior )?(msl|medical science liaison) experience"
+
+weights:
+  therapeutic_match: 25
+  remote_bonus: 5
+  geography:
+    florida: 30
+    southeast: 20
+    remote_us: 15
+    other_us: 0
+    unknown: 5
+    non_us: -50
+  experience:
+    entry_ok: 10
+    unknown: 0
+    experience_required: -25
+
+code_red:
+  role_families: [msl]
+  require_therapeutic_match: true
+  geographies: [florida, southeast]
+  geographies_llm: [florida, southeast_including_florida]
+
+thresholds:
+  prescore_min: 35
+  excellent_min: 85
+  strong_min: 70
+  reject_below: 40
+  max_partial_for_excellent: 1
+
+llm:
+  effort: high
+
+followup_cadence_days:
+  - [recruiter_note, 3]
+  - [hiring_manager_note, 7]
+  - [peer_msl_note, 14]
+  - [close_or_escalate, 21]

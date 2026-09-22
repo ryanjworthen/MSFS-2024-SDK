@@ -1,0 +1,23 @@
+# ---- personal data: never committed ----
+corpus/*
+!corpus/README.md
+!corpus/manifest.example.yaml
+!corpus/templates/
+config/profile.yaml
+config/*.local.yaml
+.env
+.env.*
+state/
+output/
+browser-profile/
+*.sqlite
+*.sqlite-journal
+
+# ---- python ----
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
