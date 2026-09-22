@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "msl-autopilot"
+version = "0.1.0"
+description = "Job-board monitoring, fit triage, code-red alerting, and human-in-the-loop application filling for a neuropsychiatry Medical Science Liaison job search. Runs on Claude or ChatGPT."
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+dependencies = [
+    "httpx>=0.27",
+    "pydantic>=2.6",
+    "pyyaml>=6.0",
+    "feedparser>=6.0",
+    "beautifulsoup4>=4.12",
+    "lxml>=5.0",
+    "pypdf>=4.0",
+    "python-docx>=1.1",
+    "rank-bm25>=0.2.2",
+    "typer>=0.12",
+    "rich>=13.7",
+    "jinja2>=3.1",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+anthropic = ["anthropic>=1.4"]
+openai = ["openai>=3.0"]
+browser = ["playwright>=1.45"]
+mcp = ["mcp>=1.2"]
+all = ["anthropic>=1.4", "openai>=3.0", "playwright>=1.45", "mcp>=1.2"]
+dev = ["pytest>=8.0", "pytest-timeout>=2.3"]
+
+[project.scripts]
+msl-autopilot = "msl_autopilot.cli:app"
+
+[tool.setuptools.packages.find]
+include = ["msl_autopilot*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

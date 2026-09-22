@@ -1,0 +1,211 @@
+# Target companies and their career-site endpoints.
+#
+# Mapped on 2026-09-08 (Tier A/B) and 2026-09-22 (Tier C, contract providers) from indexed job URLs and public
+# scraper configurations. The build environment could not reach career sites, so nothing here has been fetched by the
+# pipeline yet: run `msl-autopilot probe-targets` once from your own network, then set enabled: false on anything that
+# errors and fix identifiers as needed. Entries marked confidence: low are disabled until you confirm them; provider
+# web search (boards.yaml) covers those companies meanwhile.
+#
+# endpoint.kind must be one of the adapters in msl_autopilot/discovery/registry.py:
+#   workday | greenhouse | lever | smartrecruiters | phenom | eightfold | successfactors | oracle_hcm | icims | ukg | talemetry | html
+
+queries:
+  - "Medical Science Liaison"
+  - "MSL"
+  - "Field Medical"
+  - "Medical Liaison"
+  - "Clinical Science Liaison"
+
+companies:
+  # ================= Tier A: build a bespoke package =================
+  - company: AbbVie
+    tier: A
+    careers_url: https://careers.abbvie.com/en/jobs
+    endpoint: {kind: smartrecruiters, company_id: AbbVie}
+    confidence: high
+    notes: "careers.abbvie.com is an Attrax front-end over SmartRecruiters ('-jid-' URLs). Cerevel roles post here. HTML fallback: kind: html, search_url https://careers.abbvie.com/en/jobs?q={q}&li=US, link_pattern '-jid-'."
+  - company: Bristol Myers Squibb
+    tier: A
+    careers_url: https://careers.bms.com/
+    endpoint: {kind: workday, host: bristolmyerssquibb.wd5.myworkdayjobs.com, tenant: bristolmyerssquibb, site: BMS}
+    confidence: high
+    notes: "Karuna (Cobenfy) roles post here. jobs.bms.com (Eightfold) API returns 403; use Workday."
+  - company: Johnson & Johnson
+    tier: A
+    careers_url: https://www.careers.jnj.com/en/jobs/
+    endpoint: {kind: workday, host: jj.wd5.myworkdayjobs.com, tenant: jj, site: JJ}
+    confidence: high
+    notes: "Intra-Cellular (Caplyta) field medical posts under J&J (jobs.jnj.com req ids end in W)."
+  - company: Axsome Therapeutics
+    tier: A
+    careers_url: https://www.axsome.com/careers/current-opportunities/
+    endpoint: {kind: greenhouse, board: axsometherapeutics}
+    confidence: high
+
+  # ================= Tier B: strong fit =================
+  - company: Neurocrine Biosciences
+    tier: B
+    careers_url: https://www.neurocrine.com/work-with-us/
+    endpoint: {kind: workday, host: neurocrine.wd5.myworkdayjobs.com, tenant: neurocrine, site: Neurocrinecareers}
+    confidence: high
+  - company: Otsuka
+    tier: B
+    careers_url: https://www.otsuka-us.com/careers-join-otsuka
+    endpoint: {kind: workday, host: vhr-otsuka.wd1.myworkdayjobs.com, tenant: vhr-otsuka, site: External}
+    confidence: medium
+    notes: "Third-party logs showed HTTP 422 from this tenant's CXS endpoint on 2026-09-07. If probe fails: kind: html, search_url https://vhr-otsuka.wd1.myworkdayjobs.com/External?q={q}, render: true."
+  - company: Lundbeck
+    tier: B
+    careers_url: https://www.lundbeck.com/us/careers
+    endpoint: {kind: successfactors, host: jobs.lundbeck}
+    confidence: medium
+  - company: Alkermes
+    tier: B
+    careers_url: https://www.alkermes.com/careers
+    endpoint: {kind: oracle_hcm, host: hbap.fa.us1.oraclecloud.com, site: CX_1}
+    confidence: high
+    notes: "Florida psychiatry MSL posted and reposted in 2026; Southeast neurology MSL (Tampa) seen 2026-09."
+  - company: Teva Pharmaceuticals
+    tier: B
+    careers_url: https://www.careers.teva/careers
+    endpoint: {kind: eightfold, host: www.careers.teva, domain: tevapharm.com}
+    confidence: medium
+  - company: Acadia Pharmaceuticals
+    tier: B
+    careers_url: https://acadia.com/en-us/careers/job-board
+    endpoint: {kind: greenhouse, board: acadiapharmaceuticals}
+    confidence: high
+  - company: Vanda Pharmaceuticals
+    tier: B
+    careers_url: https://www.vandapharma.com/careers
+    endpoint: {kind: ukg, tenant: VAN1011VANP, board: 71a647a6-b80b-48a6-b60f-7159443cfd30}
+    confidence: high
+    notes: "Launch-stage (Bysanti); Southeast psychiatry MSL posted March 2026."
+
+  # ================= Tier C: adjacent or narrower fit =================
+  - company: Supernus Pharmaceuticals
+    tier: C
+    careers_url: https://www.supernus.com/careers
+    endpoint: {kind: ukg, host: gusea1p01.rec.pro.ukg.net, tenant: SUP1013SUPR}
+    confidence: medium
+    notes: "Board GUID is discovered automatically from the tenant root redirect. Sage (postpartum depression) roles post here."
+  - company: Biogen
+    tier: C
+    careers_url: https://www.biogen.com/careers.html
+    endpoint: {kind: workday, host: biibhr.wd3.myworkdayjobs.com, tenant: biibhr, site: external}
+    confidence: high
+  - company: Eli Lilly
+    tier: C
+    careers_url: https://careers.lilly.com/
+    endpoint: {kind: workday, host: lilly.wd5.myworkdayjobs.com, tenant: lilly, site: LLY}
+    confidence: high
+    notes: "Orlando and Tampa neuroscience MSL seats appeared within the last year."
+  - company: Jazz Pharmaceuticals
+    tier: C
+    careers_url: https://www.jazzpharma.com/careers/
+    endpoint: {kind: workday, host: vhr-jazz.wd1.myworkdayjobs.com, tenant: vhr-jazz, site: JazzPharmaceuticals}
+    confidence: high
+  - company: Sumitomo Pharma America
+    tier: C
+    careers_url: https://www.us.sumitomo-pharma.com/careers/
+    endpoint: {kind: workday, host: sumitomopharma.wd5.myworkdayjobs.com, tenant: sumitomopharma, site: SMPA}
+    confidence: high
+  - company: Takeda
+    tier: C
+    careers_url: https://jobs.takeda.com/
+    endpoint: {kind: workday, host: takeda.wd3.myworkdayjobs.com, tenant: takeda, site: External}
+    confidence: high
+  - company: UCB
+    tier: C
+    careers_url: https://careers.ucb.com/
+    endpoint: {kind: phenom, host: careers.ucb.com, lang: en_global, country: global, page_id: page17, selected_fields: {country: ["United States"]}}
+    confidence: medium
+    notes: "If the widgets call fails: kind: html, search_url https://careers.ucb.com/global/en/search-results?keywords={q}, render: true."
+  - company: Idorsia
+    tier: C
+    careers_url: https://careers.idorsia.com/
+    endpoint: {kind: successfactors, host: careers.idorsia.com}
+    confidence: high
+  - company: Compass Pathways
+    tier: C
+    careers_url: https://compasspathways.com/careers/
+    endpoint: {kind: greenhouse, board: compasspathways}
+    confidence: medium
+    notes: "If the US API 404s the board may be on the EU instance (boards-api.eu.greenhouse.io); psilocybin program, launch build expected."
+  - company: Neumora Therapeutics
+    tier: C
+    careers_url: https://neumoratx.com/careers/
+    endpoint: {kind: greenhouse, board: neumora}
+    confidence: high
+  - company: Harmony Biosciences
+    tier: C
+    enabled: false
+    careers_url: https://www.harmonybiosciences.com/careers/
+    endpoint: {kind: html, search_url: "https://www.harmonybiosciences.com/careers/", render: true, link_pattern: "job|career|position"}
+    confidence: low
+  - company: Alto Neuroscience
+    tier: C
+    enabled: false
+    careers_url: https://ats.rippling.com/alto-neuroscience-inc/jobs
+    endpoint: {kind: html, search_url: "https://ats.rippling.com/alto-neuroscience-inc/jobs", render: true, link_pattern: "/jobs/"}
+    confidence: medium
+    notes: "Clinical-stage; no field medical roles yet."
+
+  # ================= Contract field-medical providers =================
+  - company: Syneos Health
+    tier: contract
+    careers_url: https://www.syneoshealth.com/careers
+    endpoint: {kind: talemetry, base: "https://www.syneoshealth.com/careers"}
+    confidence: medium
+    notes: "Talemetry portal; also commercialcareers.syneoshealth.com. Taylor Strategy Partners is a Syneos company."
+  - company: Taylor Strategy Partners
+    tier: contract
+    careers_url: https://careers.taylor-strategy.com/
+    endpoint: {kind: talemetry, base: "https://careers.taylor-strategy.com"}
+    confidence: medium
+  - company: Inizio Engage
+    tier: contract
+    careers_url: https://engagecareers.inizioengage.com/en_GB/careers/SearchJobs
+    endpoint: {kind: html, search_url: "https://engagecareers.inizioengage.com/en_GB/careers/SearchJobs/{q}", link_pattern: "/careers/JobDetail/"}
+    confidence: medium
+    notes: "Avature portal; a Miami MSL posting was seen on Glassdoor in 2026."
+  - company: IQVIA
+    tier: contract
+    careers_url: https://jobs.iqvia.com/
+    endpoint: {kind: workday, host: iqvia.wd1.myworkdayjobs.com, tenant: iqvia, site: IQVIA}
+    confidence: high
+  - company: EVERSANA
+    tier: contract
+    careers_url: https://careers.smartrecruiters.com/EVERSANA1
+    endpoint: {kind: smartrecruiters, company_id: EVERSANA1}
+    confidence: high
+  - company: Amplity Health
+    tier: contract
+    careers_url: https://amplity.wd1.myworkdayjobs.com/AmplityHealth
+    endpoint: {kind: workday, host: amplity.wd1.myworkdayjobs.com, tenant: amplity, site: AmplityHealth}
+    confidence: high
+    notes: "A 'Medical Science Liaison - EST/CST' seat in Florida (R5830) was indexed in September 2026."
+  - company: Cencora
+    tier: contract
+    careers_url: https://careers.cencora.com/us/en
+    endpoint: {kind: workday, host: myhrabc.wd5.myworkdayjobs.com, tenant: myhrabc, site: Global}
+    confidence: high
+    notes: "Xcenda and PharmaLex field medical roles post under this site."
+  - company: ICON plc
+    tier: contract
+    careers_url: https://careers.iconplc.com/
+    endpoint: {kind: workday, host: icon.wd3.myworkdayjobs.com, tenant: icon, site: broadbean_external}
+    confidence: medium
+    notes: "HTML fallback: kind: html, search_url https://careers.iconplc.com/jobs?q={q}&page=1, link_pattern '-jid-'."
+  - company: Parexel
+    tier: contract
+    careers_url: https://jobs.parexel.com/
+    endpoint: {kind: workday, host: parexel.wd1.myworkdayjobs.com, tenant: parexel, site: Parexel_External_Careers}
+    confidence: high
+  - company: The Medical Affairs Company
+    tier: contract
+    enabled: false
+    careers_url: https://www.themedicalaffairscompany.com/careers/current-opportunities/
+    endpoint: {kind: html, search_url: "https://www.themedicalaffairscompany.com/careers/current-opportunities/", render: true, link_pattern: "job|career|opportunit|position"}
+    confidence: low
+    notes: "TMAC posted 'Medical Science Liaison (MSL), CNS/Neuropsychiatry (Southeast)' in August 2026 (seen via LinkedIn alert). Board is likely embedded; inspect from your network and set the endpoint."

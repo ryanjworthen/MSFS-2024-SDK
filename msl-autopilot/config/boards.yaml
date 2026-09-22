@@ -1,0 +1,86 @@
+# Job boards and aggregators. Company career sites are in targets.yaml.
+# Policy: never scrape LinkedIn, Indeed, Glassdoor, or ZipRecruiter (their terms forbid it). Those boards are covered by
+# (1) saved-search alert emails read over IMAP and (2) provider web search. Feed URLs below were researched on
+# 2026-09-21 from published feed patterns and public configurations; the build environment could not fetch them, so
+# the first cycle you run will tell you which return items (a failing feed logs a warning and returns nothing).
+
+queries:
+  - "Medical Science Liaison psychiatry"
+  - "Medical Science Liaison neuroscience"
+  - "Medical Science Liaison CNS"
+  - "Field Medical psychiatry"
+  - "Medical Science Liaison Florida"
+
+sources:
+  # ---- Alert emails (LinkedIn jobalerts-noreply@linkedin.com, Indeed alert@indeed.com, ZipRecruiter alerts@ziprecruiter.com,
+  #      Glassdoor noreply@glassdoor.com, BioSpace @biospace.com, MSL Society career center careercenter.themsls.org) ----
+  - name: gmail_alerts
+    kind: email
+    enabled: true
+    folder: JobAlerts          # Gmail label with "Show in IMAP" ticked; filters route the senders above to it
+    max_messages: 40
+    mark_seen: true
+
+  # ---- Provider web search (Claude web_search tool or OpenAI web_search); cheap and terms-compliant ----
+  - name: websearch
+    kind: websearch
+    enabled: true
+    max_uses: 6
+    queries:
+      - '"Medical Science Liaison" psychiatry Florida'
+      - '"Medical Science Liaison" neuroscience "South Florida" OR Miami OR "Fort Lauderdale" OR "West Palm Beach"'
+      - '"Medical Science Liaison" psychiatry Southeast'
+      - '"Field Medical" psychiatry OR neuroscience Florida'
+      - 'site:myworkdayjobs.com "Medical Science Liaison" psychiatry'
+      - 'site:linkedin.com/jobs "Medical Science Liaison" psychiatry Florida'
+      - 'site:indeed.com "Medical Science Liaison" neuroscience Florida'
+      - '"Medical Science Liaison" "tardive dyskinesia" OR schizophrenia OR bipolar OR "major depressive"'
+      - '"Medical Science Liaison" contract OR "field medical" "Syneos" OR "Inizio" OR "IQVIA" OR "EVERSANA" OR "TMAC" psychiatry'
+      - '"Clinical Evaluation" OR "Clinical Affairs" specialist remote "EU MDR"'
+
+  # ---- RSS feeds (Madgex job boards publish /jobsrss/) ----
+  - name: biospace
+    kind: rss
+    enabled: true
+    url: "https://jobs.biospace.com/jobsrss/?keywords={q}&countrycode=US"
+  - name: science_careers
+    kind: rss
+    enabled: true
+    url: "https://jobs.sciencecareers.org/jobsrss/?keywords={q}&countrycode=US"
+  - name: nature_careers
+    kind: rss
+    enabled: true
+    url: "https://www.nature.com/naturecareers/jobsrss/?keywords={q}&countrycode=US"
+  - name: pharmiweb
+    kind: rss
+    enabled: false           # candidate URL; enable after one manual check in a browser
+    url: "https://www.pharmiweb.jobs/jobsrss/?keywords={q}"
+  - name: msl_society
+    kind: rss
+    enabled: false           # no published feed found; use the career center's email alerts (careercenter.themsls.org). Candidates to test:
+    url: "https://careercenter.themsls.org/jobs/?keywords={q}&display=rss"
+  - name: google_alerts
+    kind: rss
+    enabled: false           # create a Google Alert for "medical science liaison" psychiatry, deliver to RSS, paste the feed URL here
+    url: "https://www.google.com/alerts/feeds/USER_ID/ALERT_ID"
+
+  # ---- Keyed aggregator APIs (free developer keys; each is a no-op until its key is set) ----
+  - name: adzuna              # developer.adzuna.com/signup (about 1,000 calls/month free)
+    kind: adzuna
+    enabled: true
+    where: ["Florida", ""]
+    max_days_old: 21
+  - name: jooble              # jooble.org/api/about (free key, lifetime cap reported around 500 requests: cadence daily)
+    kind: jooble
+    enabled: true
+    cadence: daily
+    locations: ["Florida", ""]
+  - name: jsearch             # rapidapi.com JSearch (200 requests/month free): Google for Jobs coverage, once a day, three queries
+    kind: jsearch
+    enabled: true
+    cadence: daily
+    date_posted: week
+    queries:
+      - "Medical Science Liaison psychiatry Florida"
+      - "Medical Science Liaison neuroscience Florida"
+      - "Medical Science Liaison psychiatry remote"
